@@ -1225,55 +1225,49 @@
   }
   .sign-block .sign-lead {
     display: block;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    letter-spacing: 0.28em;
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.22em;
     text-transform: uppercase;
-    color: #9A9A95;
+    color: var(--warm);
     margin-bottom: 14px;
+    font-weight: 300;
   }
   .signature {
-    font-family: 'Cormorant', Georgia, serif;
-    font-style: italic;
-    font-weight: 800;
-    font-size: 62px;
+    font-family: 'Great Vibes', cursive;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 72px;
     color: var(--warm);
-    letter-spacing: -0.025em;
-    line-height: 0.9;
+    letter-spacing: 0.01em;
+    line-height: 1;
     display: inline-block;
-    transform: rotate(-4deg);
+    transform: none;
     position: relative;
   }
   .signature::after {
-    content: "";
-    position: absolute;
-    left: 4%;
-    right: 8%;
-    bottom: -6px;
-    height: 2px;
-    background: var(--warm);
-    opacity: 0.35;
-    border-radius: 2px;
-    transform: rotate(1.5deg) skewX(-6deg);
+    display: none;
   }
   .sign-block .sign-title {
     display: block;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    letter-spacing: 0.28em;
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.22em;
     text-transform: uppercase;
-    color: #C4C2BC;
+    color: var(--muted);
     margin-top: 22px;
     transform: translateX(4px);
+    font-weight: 300;
   }
 
   /* =================== CTA =================== */
   .cta-block {
-    background: #2D0F1E;
-    color: var(--paper);
+    background: var(--paper-blush);
+    color: var(--ink);
     padding: 120px 0;
     position: relative;
     overflow: hidden;
+    border-top: 1px solid var(--rule);
   }
   .cta-block::before {
     content: "";
@@ -1282,7 +1276,7 @@
     right: -150px;
     width: 600px;
     height: 600px;
-    background: radial-gradient(circle, rgba(196, 116, 138, 0.30) 0%, transparent 60%);
+    background: radial-gradient(circle, rgba(212, 132, 154, 0.18) 0%, transparent 60%);
     pointer-events: none;
   }
   .cta-block::after {
@@ -1293,7 +1287,7 @@
     font-family: 'Cormorant', Georgia, serif;
     font-style: italic;
     font-size: 180px;
-    color: rgba(253, 248, 245, 0.04);
+    color: rgba(42, 26, 26, 0.04);
     line-height: 0.85;
     font-weight: 800;
     letter-spacing: -0.04em;
@@ -1301,55 +1295,55 @@
   }
   .cta-block .container { display: grid; grid-template-columns: 180px 1fr; gap: 48px; align-items: start; position: relative; z-index: 1; }
   .cta-block .section-num {
-    color: var(--warm-soft);
+    color: var(--warm);
     border-top: 1px solid var(--warm);
     padding-top: 14px;
     display: inline-block;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 12px;
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
     letter-spacing: 0.22em;
+    font-weight: 300;
   }
   .cta-block h2 {
-    color: var(--paper);
+    color: var(--ink);
     margin-bottom: 36px;
     max-width: 16ch;
-    font-weight: 300;
-    font-variation-settings: 'opsz' 144, 'SOFT' 30;
+    font-weight: 400;
   }
   .cta-block h2 em {
     font-style: italic;
-    color: var(--warm-soft);
+    color: var(--warm);
     font-weight: 300;
     font-variation-settings: 'opsz' 144, 'SOFT' 100;
   }
-  .cta-block p { color: #C4C2BC; font-size: 18px; max-width: 58ch; margin-bottom: 44px; line-height: 1.6; }
+  .cta-block p { color: var(--ink-soft); font-size: 18px; max-width: 58ch; margin-bottom: 44px; line-height: 1.6; }
   .cta-links { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 60px; }
   .cta-links a {
-    color: var(--paper);
-    border: 1px solid #555;
+    color: var(--ink);
+    border: 1px solid var(--rule-strong);
     padding: 14px 24px;
     border-radius: 100px;
     font-size: 14px;
     font-weight: 500;
     transition: all .2s var(--ease);
   }
-  .cta-links a:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
-  .cta-links a.primary { background: var(--paper); color: var(--ink); border-color: var(--paper); }
-  .cta-links a.primary:hover { background: transparent; color: var(--paper); }
+  .cta-links a:hover { background: var(--warm); color: white; border-color: var(--warm); }
+  .cta-links a.primary { background: var(--warm); color: white; border-color: var(--warm); }
+  .cta-links a.primary:hover { background: var(--ink); color: white; border-color: var(--ink); }
   .footer-meta {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 32px;
     padding-top: 40px;
-    border-top: 1px solid rgba(253, 248, 245, 0.12);
+    border-top: 1px solid var(--rule);
     font-family: 'Jost', sans-serif;
     font-size: 10px;
     font-style: normal;
-    color: rgba(253, 248, 245, 0.45);
+    color: var(--muted);
     letter-spacing: 0.14em;
     text-transform: uppercase;
   }
-  .footer-meta strong { color: var(--paper); font-weight: 700; font-style: normal; display: block; margin-bottom: 6px; }
+  .footer-meta strong { color: var(--ink); font-weight: 600; font-style: normal; display: block; margin-bottom: 6px; }
 
   /* =================== COLOPHON (final credit) =================== */
   .colophon {
@@ -1746,12 +1740,12 @@
   }
   .seal .ring-text svg { width: 100%; height: 100%; display: block; }
   .seal .ring-text text {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 9px;
-    letter-spacing: 0.22em;
+    font-family: 'Jost', sans-serif;
+    font-size: 8.5px;
+    letter-spacing: 0.18em;
     fill: var(--warm);
     text-transform: uppercase;
-    font-weight: 500;
+    font-weight: 300;
   }
   .seal .center-mark {
     position: relative;
@@ -1763,13 +1757,12 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    font-family: 'Fraunces', serif;
+    font-family: 'Cormorant', Georgia, serif;
     font-size: 26px;
     font-style: italic;
-    font-weight: 300;
+    font-weight: 400;
     color: var(--warm);
     letter-spacing: -0.04em;
-    font-variation-settings: 'opsz' 144, 'SOFT' 100, 'WONK' 1;
   }
   .seal .center-mark::before,
   .seal .center-mark::after {
@@ -2527,7 +2520,7 @@
 <!-- Photo break -->
 <div class="photo-break no-print">
   <img
-    src="https://images.unsplash.com/photo-1487530811015-780780fc2f35?w=1600&h=1000&q=90&fit=crop&crop=center"
+    src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=1600&h=1000&q=90&fit=crop&crop=center"
     alt="Soft feminine aesthetic"
     style="filter: brightness(1.1) saturate(0.6);"
   />
@@ -3243,30 +3236,27 @@
         <a href="https://www.linkedin.com/in/jenny-online-business-manager-project-manager/" target="_blank" rel="noopener">LinkedIn →</a>
       </div>
 
-      <div class="sign-row" style="display: flex; align-items: center; gap: 44px; flex-wrap: wrap; margin-bottom: 48px;">
+      <div class="sign-row" style="margin-bottom: 48px;">
         <div class="sign-block">
           <span class="sign-lead">Let's build something that lasts —</span>
-          <span class="signature">Jenny Lansangan</span>
-          <span class="sign-title">Tech PM · Marketing Ops · Automation</span>
-        </div>
-        <div class="seal no-print" aria-hidden="true">
-          <div class="ring-text">
-            <svg viewBox="0 0 132 132">
-              <defs>
-                <path id="seal-arc-top-cta" d="M 66,66 m -52,0 a 52,52 0 1,1 104,0" fill="none"/>
-                <path id="seal-arc-bot-cta" d="M 66,66 m -52,0 a 52,52 0 1,0 104,0" fill="none"/>
-              </defs>
-              <circle cx="66" cy="66" r="62" fill="none" stroke="rgba(230,199,168,0.55)" stroke-width="0.6"/>
-              <circle cx="66" cy="66" r="54" fill="none" stroke="rgba(230,199,168,0.35)" stroke-width="0.4"/>
-              <text>
-                <textPath href="#seal-arc-top-cta" startOffset="50%" text-anchor="middle" fill="#E6C7A8">EST · MMX · JENNY · LANSANGAN</textPath>
-              </text>
-              <text>
-                <textPath href="#seal-arc-bot-cta" startOffset="50%" text-anchor="middle" fill="#E6C7A8">· TECH PM · MARKETING OPS · AUTOMATION ·</textPath>
-              </text>
+          <div style="display: flex; align-items: center; gap: 16px;">
+            <span class="signature">Jenny Lansangan</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 100 100" aria-hidden="true" style="flex-shrink:0; opacity:0.85;">
+              <!-- petals -->
+              <ellipse cx="50" cy="28" rx="8" ry="16" fill="#F5C8D4" transform="rotate(0,50,50)"/>
+              <ellipse cx="50" cy="28" rx="8" ry="16" fill="#F0B8C8" transform="rotate(45,50,50)"/>
+              <ellipse cx="50" cy="28" rx="8" ry="16" fill="#F5C8D4" transform="rotate(90,50,50)"/>
+              <ellipse cx="50" cy="28" rx="8" ry="16" fill="#F0B8C8" transform="rotate(135,50,50)"/>
+              <ellipse cx="50" cy="28" rx="8" ry="16" fill="#F5C8D4" transform="rotate(180,50,50)"/>
+              <ellipse cx="50" cy="28" rx="8" ry="16" fill="#F0B8C8" transform="rotate(225,50,50)"/>
+              <ellipse cx="50" cy="28" rx="8" ry="16" fill="#F5C8D4" transform="rotate(270,50,50)"/>
+              <ellipse cx="50" cy="28" rx="8" ry="16" fill="#F0B8C8" transform="rotate(315,50,50)"/>
+              <!-- centre -->
+              <circle cx="50" cy="50" r="12" fill="#D4849A"/>
+              <circle cx="50" cy="50" r="7" fill="#ECC8D4"/>
             </svg>
           </div>
-          <div class="center-mark" style="border-color: #E6C7A8; color: #E6C7A8;">J<em style="font-style: italic;">L</em></div>
+          <span class="sign-title">Tech PM · Marketing Ops · Automation</span>
         </div>
       </div>
 
