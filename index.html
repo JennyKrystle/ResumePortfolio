@@ -7,7 +7,7 @@
 <meta name="description" content="Interactive résumé and portfolio. Sixteen years running digital projects and building the back-end systems, websites, and funnels that let agency owners, coaches, and founders stop being the bottleneck." />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,300;1,9..40,400&family=Jost:ital,wght@0,200;0,300;0,400;0,500;0,600;1,200;1,300;1,400&family=Great+Vibes&display=swap" rel="stylesheet">
 <style>
   /* ================================================================
      JENNY LANSANGAN — Combined Résumé & Portfolio
@@ -18,25 +18,25 @@
      ================================================================ */
 
   :root {
-    --paper: #FAF7F0;
-    --paper-warm: #F3EBDA;
-    --paper-blush: #F5E6DC;
-    --paper-deep: #EDE4D1;
-    --ink: #1A1A18;
-    --ink-soft: #3A3835;
-    --muted: #6E6B65;
-    --muted-soft: #9A9A95;
-    --rule: #E0DBD0;
-    --rule-strong: #C5BFAE;
-    --accent: #23314D;
-    --accent-soft: #ECEDF2;
-    --warm: #A87850;
-    --warm-soft: #E6C7A8;
-    --pink: #FF3EA5;
-    --pink-soft: #FFB8D9;
-    --orange: #FF8A3D;
-    --highlight: #FFF4D9;
-    --radius: 4px;
+    --paper: #FDFBFA;
+    --paper-warm: #FBF5F5;
+    --paper-blush: #F9EEEE;
+    --paper-deep: #F5E5E5;
+    --ink: #1C1C1C;
+    --ink-soft: #3D3535;
+    --muted: #9C8888;
+    --muted-soft: #C4B4B4;
+    --rule: #EDE0E0;
+    --rule-strong: #DEC8C8;
+    --accent: #D4849A;
+    --accent-soft: #FDF0F2;
+    --warm: #D4849A;
+    --warm-soft: #F0CDD5;
+    --pink: #F5CDD4;
+    --pink-soft: #FAE8EC;
+    --orange: #E8A0A8;
+    --highlight: #FFF5F7;
+    --radius: 2px;
     --container: 1180px;
     --ease: cubic-bezier(.4,0,.2,1);
   }
@@ -45,9 +45,9 @@
   html { scroll-behavior: smooth; }
 
   body {
-    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-family: 'DM Sans', system-ui, sans-serif;
     font-size: 17px;
-    line-height: 1.6;
+    line-height: 1.65;
     color: var(--ink-soft);
     background: var(--paper);
     -webkit-font-smoothing: antialiased;
@@ -55,21 +55,20 @@
     text-rendering: optimizeLegibility;
   }
 
-  .serif { font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 30, 'WONK' 0; }
-  .mono  { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; }
+  .serif { font-family: 'Cormorant', Georgia, serif; font-weight: 400; }
+  .mono  { font-family: 'Jost', sans-serif; font-weight: 400; letter-spacing: 0.08em; }
 
   h1, h2, h3, h4 {
-    font-family: 'Fraunces', Georgia, serif;
+    font-family: 'Cormorant', Georgia, serif;
     color: var(--ink);
-    font-weight: 400;
-    letter-spacing: -0.02em;
+    font-weight: 500;
+    letter-spacing: -0.01em;
     line-height: 1.1;
-    font-variation-settings: 'SOFT' 30, 'WONK' 0;
   }
-  h1 { font-size: clamp(2.75rem, 7vw, 5.25rem); font-weight: 300; }
-  h2 { font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 400; }
-  h3 { font-size: clamp(1.375rem, 2.5vw, 1.875rem); font-weight: 500; }
-  h4 { font-size: 1.125rem; font-weight: 600; letter-spacing: 0; font-family: 'Inter', sans-serif; color: var(--ink); }
+  h1 { font-size: clamp(3rem, 7.5vw, 5.5rem); font-weight: 400; letter-spacing: -0.02em; }
+  h2 { font-size: clamp(2.25rem, 4.5vw, 3.5rem); font-weight: 400; }
+  h3 { font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 500; }
+  h4 { font-size: 1.125rem; font-weight: 500; letter-spacing: 0; font-family: 'DM Sans', sans-serif; color: var(--ink); }
 
   p { margin-bottom: 1em; max-width: 68ch; }
   p:last-child { margin-bottom: 0; }
@@ -83,12 +82,13 @@
   a:hover { border-color: var(--accent); color: var(--accent); }
 
   .label {
-    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-family: 'Jost', sans-serif;
     font-size: 11px;
-    letter-spacing: 0.18em;
+    letter-spacing: 0.20em;
     text-transform: uppercase;
     color: var(--muted);
-    font-weight: 500;
+    font-style: normal;
+    font-weight: 400;
   }
   .label-ink { color: var(--ink); }
   .label-accent { color: var(--accent); }
@@ -130,10 +130,11 @@
     margin: 0 auto;
   }
   nav.top .brand {
-    font-family: 'Fraunces', serif;
-    font-weight: 500;
-    font-size: 18px;
-    letter-spacing: -0.01em;
+    font-family: 'Great Vibes', cursive;
+    font-weight: 400;
+    font-size: 26px;
+    font-style: normal;
+    letter-spacing: 0.02em;
     border: none;
     color: var(--ink);
     display: flex;
@@ -141,11 +142,13 @@
     gap: 10px;
   }
   nav.top .brand::before {
-    content: "";
-    width: 8px;
-    height: 8px;
-    background: var(--accent);
-    border-radius: 50%;
+    content: "✿";
+    color: var(--warm);
+    font-size: 14px;
+    background: none;
+    border-radius: 0;
+    width: auto;
+    height: auto;
   }
   nav.top ul {
     list-style: none;
@@ -171,16 +174,17 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'Jost', sans-serif;
     font-size: 11px;
+    font-style: normal;
     letter-spacing: 0.12em;
     color: var(--ink);
     text-transform: uppercase;
     padding: 6px 14px 6px 12px;
     border-radius: 100px;
-    background: rgba(22, 163, 74, 0.07);
-    border: 1px solid rgba(22, 163, 74, 0.35);
-    font-weight: 500;
+    background: rgba(212, 132, 154, 0.10);
+    border: 1px solid rgba(212, 132, 154, 0.35);
+    font-weight: 600;
   }
   nav.top .avail-pill .dot {
     width: 8px;
@@ -201,25 +205,24 @@
 
   /* =================== HERO =================== */
   section.hero {
-    padding: 96px 0 80px;
+    padding: 72px 0 80px;
     border-bottom: 1px solid var(--rule);
     position: relative;
     overflow: hidden;
     background:
-      radial-gradient(ellipse at top right, rgba(168, 120, 80, 0.08) 0%, transparent 55%),
-      radial-gradient(ellipse at bottom left, rgba(35, 49, 77, 0.05) 0%, transparent 55%);
+      radial-gradient(ellipse at top right, rgba(196, 116, 138, 0.14) 0%, transparent 55%),
+      radial-gradient(ellipse at bottom left, rgba(232, 132, 154, 0.08) 0%, transparent 55%);
   }
   section.hero::after {
     content: "JL";
     position: absolute;
     right: -20px;
     bottom: -80px;
-    font-family: 'Fraunces', serif;
+    font-family: 'Cormorant', Georgia, serif;
     font-size: 520px;
-    font-weight: 200;
-    font-style: italic;
-    color: rgba(35, 49, 77, 0.04);
-    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+    font-weight: 800;
+    font-style: normal;
+    color: rgba(212, 132, 154, 0.06);
     line-height: 0.85;
     pointer-events: none;
     letter-spacing: -0.08em;
@@ -231,8 +234,8 @@
     right: 0; bottom: 0;
     background: radial-gradient(
       circle 360px at var(--mx, 70%) var(--my, 30%),
-      rgba(168, 120, 80, 0.12) 0%,
-      rgba(255, 62, 165, 0.04) 40%,
+      rgba(196, 116, 138, 0.14) 0%,
+      rgba(232, 132, 154, 0.06) 40%,
       transparent 75%
     );
     pointer-events: none;
@@ -316,9 +319,8 @@
   }
   section.hero h1 em {
     font-style: italic;
-    font-weight: 300;
-    color: var(--accent);
-    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+    font-weight: 400;
+    color: var(--warm);
   }
   section.hero .lede {
     font-size: 20px;
@@ -376,17 +378,16 @@
     padding-right: 16px;
   }
   section.hero .stat .num {
-    font-family: 'Fraunces', serif;
+    font-family: 'Cormorant', Georgia, serif;
     font-size: 52px;
-    font-weight: 300;
-    color: var(--accent);
+    font-weight: 800;
+    color: var(--warm);
     line-height: 1;
     letter-spacing: -0.03em;
     display: block;
     margin-bottom: 10px;
-    font-variation-settings: 'opsz' 144, 'SOFT' 30;
   }
-  section.hero .stat .num sup { font-size: 18px; color: var(--warm); font-weight: 400; }
+  section.hero .stat .num sup { font-size: 18px; color: var(--muted); font-weight: 600; }
   section.hero .stat .txt { color: var(--muted); font-size: 13px; max-width: 22ch; line-height: 1.5; }
 
   /* =================== CLIENT MARQUEE =================== */
@@ -417,19 +418,19 @@
   }
   .marquee:hover .marquee-inner { animation-play-state: paused; }
   .marquee-item {
-    font-family: 'Fraunces', serif;
-    font-size: 22px;
-    font-weight: 400;
+    font-family: 'Jost', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
     color: var(--ink-soft);
-    letter-spacing: -0.01em;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
     white-space: nowrap;
-    font-variation-settings: 'opsz' 144, 'SOFT' 40;
+    font-style: normal;
   }
   .marquee-item em {
-    font-style: italic;
+    font-style: normal;
     color: var(--warm);
     font-weight: 400;
-    font-variation-settings: 'opsz' 144, 'SOFT' 100;
   }
   .marquee-dot {
     width: 6px;
@@ -463,13 +464,13 @@
   }
   .ornament .mark {
     display: inline-block;
-    font-family: 'Fraunces', serif;
-    font-style: italic;
+    font-family: 'Cormorant', Georgia, serif;
+    font-style: normal;
+    font-weight: 300;
     font-size: 22px;
-    color: var(--warm);
+    color: var(--pink);
     line-height: 1;
     letter-spacing: 0.8em;
-    font-variation-settings: 'opsz' 144, 'SOFT' 100;
     padding-left: 0.8em;
   }
 
@@ -487,11 +488,12 @@
     position: absolute;
     top: 40px;
     right: 32px;
-    font-family: 'Fraunces', serif;
-    font-style: italic;
+    font-family: 'Cormorant', Georgia, serif;
+    font-style: normal;
+    font-weight: 300;
     font-size: 18px;
-    color: rgba(250, 247, 240, 0.35);
-    letter-spacing: -0.01em;
+    color: rgba(253, 248, 245, 0.25);
+    letter-spacing: 0.05em;
   }
   section.glance::after {
     content: "";
@@ -500,7 +502,7 @@
     left: -200px;
     width: 500px;
     height: 500px;
-    background: radial-gradient(circle, rgba(168, 120, 80, 0.18) 0%, transparent 65%);
+    background: radial-gradient(circle, rgba(196, 116, 138, 0.25) 0%, transparent 65%);
     pointer-events: none;
   }
   section.glance .container { position: relative; z-index: 1; }
@@ -517,25 +519,26 @@
     position: relative;
     transition: background .3s var(--ease);
   }
-  .glance-cell:hover { background: #2C3D62; }
+  .glance-cell:hover { background: #7A3050; }
   .glance-cell .num-mono {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    font-style: normal;
     color: var(--warm-soft);
-    letter-spacing: 0.22em;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
     display: block;
     margin-bottom: 20px;
-    font-weight: 500;
+    font-weight: 600;
   }
   .glance-cell h4 {
-    font-family: 'Fraunces', serif;
-    font-weight: 400;
-    font-size: 22px;
+    font-family: 'Cormorant', Georgia, serif;
+    font-weight: 500;
+    font-size: 20px;
     margin-bottom: 16px;
-    letter-spacing: -0.015em;
+    letter-spacing: -0.01em;
     color: var(--paper);
-    line-height: 1.25;
-    font-variation-settings: 'opsz' 144, 'SOFT' 50;
+    line-height: 1.3;
   }
   .glance-cell p {
     font-size: 13.5px;
@@ -559,20 +562,23 @@
     align-items: start;
   }
   .section-head .section-num {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
-    letter-spacing: 0.28em;
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    font-style: normal;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
     color: var(--muted);
     padding-top: 14px;
-    border-top: 1px solid var(--ink);
+    border-top: 1px solid var(--warm);
     display: inline-block;
     min-width: 90px;
-    font-weight: 500;
+    font-weight: 600;
   }
   .section-head .section-num::before {
-    content: "§ ";
+    content: "✦ ";
     color: var(--warm);
-    font-weight: 600;
+    font-weight: 400;
+    font-style: normal;
   }
   .section-head .section-title {
     margin: 0;
@@ -684,15 +690,15 @@
   }
   .case > * { position: relative; z-index: 1; }
   .case .case-meta .num {
-    font-family: 'Fraunces', serif;
+    font-family: 'Cormorant', Georgia, serif;
     font-size: 64px;
-    font-weight: 200;
-    color: var(--accent);
-    letter-spacing: -0.03em;
+    font-weight: 800;
+    font-style: normal;
+    color: var(--pink);
+    letter-spacing: -0.04em;
     line-height: 1;
     display: block;
     margin-bottom: 8px;
-    font-variation-settings: 'opsz' 144, 'SOFT' 50;
   }
   .case .case-meta .num::after {
     content: "";
@@ -705,14 +711,15 @@
   }
   .case .case-meta .m-row { margin-bottom: 20px; }
   .case .case-meta .m-row .m-key {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'Jost', sans-serif;
     font-size: 10px;
-    letter-spacing: 0.22em;
+    font-style: normal;
+    letter-spacing: 0.16em;
     text-transform: uppercase;
     color: var(--warm);
     display: block;
     margin-bottom: 6px;
-    font-weight: 500;
+    font-weight: 600;
   }
   .case .case-meta .m-row .m-val {
     font-size: 13.5px;
@@ -780,13 +787,14 @@
   }
   .case .case-body > div + div { margin-top: 28px; }
   .case .case-body h4 {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
-    letter-spacing: 0.2em;
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    font-style: normal;
+    letter-spacing: 0.18em;
     text-transform: uppercase;
-    color: var(--accent);
+    color: var(--warm);
     margin-bottom: 12px;
-    font-weight: 600;
+    font-weight: 700;
   }
   .case .case-body p {
     font-size: 16px;
@@ -863,7 +871,7 @@
 
   /* =================== SAMPLE WORKS (DISCIPLINE BUBBLES) =================== */
   section.samples {
-    background: #121621;
+    background: #2D0F1E;
     color: var(--paper);
     padding: 130px 0 140px;
     position: relative;
@@ -877,7 +885,7 @@
     right: -200px;
     width: 640px;
     height: 640px;
-    background: radial-gradient(circle, rgba(255, 62, 165, 0.22) 0%, rgba(255, 138, 61, 0.10) 40%, transparent 70%);
+    background: radial-gradient(circle, rgba(196, 116, 138, 0.30) 0%, rgba(212, 136, 106, 0.12) 40%, transparent 70%);
     pointer-events: none;
     z-index: 0;
   }
@@ -888,7 +896,7 @@
     left: -220px;
     width: 640px;
     height: 640px;
-    background: radial-gradient(circle, rgba(35, 49, 77, 0.55) 0%, rgba(255, 62, 165, 0.08) 45%, transparent 72%);
+    background: radial-gradient(circle, rgba(155, 79, 106, 0.45) 0%, rgba(196, 116, 138, 0.10) 45%, transparent 72%);
     pointer-events: none;
     z-index: 0;
   }
@@ -903,124 +911,98 @@
   section.samples .section-intro { color: rgba(250, 247, 240, 0.75); }
   section.samples .section-intro em { color: var(--pink); font-style: italic; }
 
+  /* =================== SAMPLE WORKS CARDS =================== */
   .samples-grid {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    gap: 28px;
+    gap: 14px;
     margin-top: 20px;
   }
-  .sample-bubble {
+  .sample-card {
     position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-    border: none;
-    color: var(--paper);
+    border-radius: 20px;
+    overflow: hidden;
+    aspect-ratio: 3/4;
+    display: block;
     text-decoration: none;
-    padding: 6px 4px 0;
-    transition: transform .5s var(--ease);
+    border: none;
+    box-shadow: 0 8px 32px -8px rgba(45,15,30,0.3);
+    transition: transform .4s cubic-bezier(.4,0,.2,1), box-shadow .4s cubic-bezier(.4,0,.2,1);
   }
-  .sample-bubble:hover { transform: translateY(-6px); color: var(--paper); border: none; }
-  .sample-bubble .ring {
-    position: relative;
-    width: 180px;
-    height: 180px;
-    border-radius: 50%;
-    padding: 5px;
-    background: conic-gradient(from 120deg, var(--pink), var(--orange), #FFD89A, var(--pink-soft), var(--pink));
-    box-shadow: 0 18px 48px -12px rgba(255, 62, 165, 0.38);
-    transition: transform .8s var(--ease), box-shadow .4s var(--ease);
+  .sample-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 28px 64px -16px rgba(45,15,30,0.40);
+    border: none;
   }
-  .sample-bubble:hover .ring {
-    transform: rotate(180deg) scale(1.03);
-    box-shadow: 0 22px 60px -10px rgba(255, 62, 165, 0.55);
-  }
-  .sample-bubble .ring::before {
-    content: "";
-    position: absolute;
-    inset: 5px;
-    border-radius: 50%;
-    background: #1A1F2E;
-  }
-  .sample-bubble .ring .inside {
-    position: relative;
-    z-index: 1;
+  .sample-card img {
     width: 100%;
     height: 100%;
-    border-radius: 50%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    background: radial-gradient(circle at 30% 30%, rgba(255, 62, 165, 0.14), transparent 60%), #1A1F2E;
-    transition: transform .8s var(--ease);
-  }
-  .sample-bubble:hover .ring .inside { transform: rotate(-180deg); }
-  .sample-bubble .ring .inside .glyph {
-    font-family: 'Fraunces', serif;
-    font-size: 52px;
-    font-weight: 300;
-    line-height: 1;
-    color: var(--paper);
-    font-variation-settings: 'opsz' 144, 'SOFT' 80;
-    letter-spacing: -0.04em;
-  }
-  .sample-bubble .ring .inside .dots {
-    display: flex;
-    gap: 6px;
-  }
-  .sample-bubble .ring .inside .dots span {
-    width: 5px;
-    height: 5px;
-    border-radius: 50%;
-    background: #FFD89A;
-    opacity: 0.85;
-  }
-  .sample-bubble .discipline {
-    margin-top: 24px;
-    font-family: 'Fraunces', serif;
-    font-size: 18px;
-    font-weight: 500;
-    color: var(--paper);
-    letter-spacing: -0.005em;
-    line-height: 1.2;
-    font-variation-settings: 'opsz' 144, 'SOFT' 40;
-  }
-  .sample-bubble .discipline em {
+    object-fit: cover;
+    object-position: center;
     display: block;
-    font-family: 'JetBrains Mono', monospace;
-    font-style: normal;
-    font-size: 10px;
-    letter-spacing: 0.22em;
-    color: var(--pink-soft);
-    margin-top: 6px;
-    text-transform: uppercase;
-    font-weight: 500;
+    transition: transform .7s cubic-bezier(.4,0,.2,1);
   }
-  .sample-bubble .click {
-    margin-top: 18px;
+  .sample-card:hover img { transform: scale(1.06); }
+  .sample-card .card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(0deg, rgba(45,15,30,0.68) 0%, rgba(45,15,30,0.02) 45%, transparent 100%);
+    transition: background .4s ease;
+  }
+  .sample-card:hover .card-overlay {
+    background: linear-gradient(0deg, rgba(45,15,30,0.78) 0%, rgba(45,15,30,0.15) 55%, transparent 100%);
+  }
+  .sample-card .card-content {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    padding: 22px 18px 18px;
+    color: white;
+  }
+  .sample-card .card-num {
+    font-family: 'Jost', sans-serif;
+    font-size: 9px;
+    font-weight: 400;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--warm-soft);
+    display: block;
+    margin-bottom: 5px;
+    opacity: 0.9;
+  }
+  .sample-card .card-title {
+    font-family: 'Cormorant', Georgia, serif;
+    font-size: 21px;
+    font-weight: 500;
+    font-style: italic;
+    color: white;
+    line-height: 1.2;
+    letter-spacing: 0;
+    margin-bottom: 10px;
+  }
+  .sample-card .card-cta {
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 9px 18px;
-    border-radius: 100px;
-    background: linear-gradient(135deg, var(--pink) 0%, var(--orange) 100%);
-    color: var(--paper);
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10.5px;
-    letter-spacing: 0.22em;
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    font-weight: 400;
+    letter-spacing: 0.16em;
     text-transform: uppercase;
-    font-weight: 500;
-    transition: transform .3s var(--ease), box-shadow .3s var(--ease);
+    color: white;
+    background: rgba(212,132,154,0.38);
+    border: 1px solid rgba(212,132,154,0.65);
+    padding: 7px 14px;
+    border-radius: 100px;
+    backdrop-filter: blur(8px);
+    opacity: 1;
+    transform: translateY(0);
+    transition: background .25s ease, border-color .25s ease;
   }
-  .sample-bubble:hover .click {
-    transform: translateY(-2px);
-    box-shadow: 0 10px 22px -6px rgba(255, 62, 165, 0.55);
+  .sample-card:hover .card-cta {
+    background: rgba(212,132,154,0.62);
+    border-color: rgba(212,132,154,1);
   }
-
-  /* Print-only flat list of sample folders */
+  /* Print-only flat list */
   .samples-flat {
     display: none;
     margin-top: 18px;
@@ -1035,16 +1017,16 @@
   }
   .samples-flat .sf-row:last-child { border-bottom: none; }
   .samples-flat .sf-key {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'Jost', sans-serif;
     font-size: 8.5pt;
     letter-spacing: 0.18em;
-    color: #A87850;
+    color: var(--warm);
     text-transform: uppercase;
     font-weight: 600;
   }
-  .samples-flat .sf-val { color: #1B2951; word-break: break-all; }
+  .samples-flat .sf-val { color: var(--ink); word-break: break-all; }
 
-  /* =================== EXPERIENCE TIMELINE =================== */
+
   .timeline {
     display: grid;
     gap: 0;
@@ -1058,30 +1040,32 @@
   }
   .role:last-child { border-bottom: none; padding-bottom: 0; }
   .role .role-date {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    font-style: normal;
     color: var(--muted);
-    letter-spacing: 0.15em;
+    letter-spacing: 0.14em;
     text-transform: uppercase;
     padding-top: 6px;
-    font-weight: 500;
+    font-weight: 600;
   }
   .role .role-title {
-    font-family: 'Fraunces', serif;
+    font-family: 'Cormorant', Georgia, serif;
     font-size: 22px;
     color: var(--ink);
-    font-weight: 500;
+    font-weight: 700;
     letter-spacing: -0.01em;
     line-height: 1.3;
     margin-bottom: 4px;
   }
   .role .role-client {
-    font-family: 'JetBrains Mono', monospace;
+    font-family: 'Jost', sans-serif;
     font-size: 12px;
-    letter-spacing: 0.08em;
-    color: var(--accent);
+    font-style: normal;
+    letter-spacing: 0.06em;
+    color: var(--warm);
     margin-bottom: 18px;
-    font-weight: 500;
+    font-weight: 600;
     text-transform: uppercase;
   }
   .role ul {
@@ -1119,13 +1103,14 @@
     padding: 32px;
   }
   .stack-col h4 {
-    font-size: 12px;
-    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    font-family: 'Jost', sans-serif;
+    font-style: normal;
     letter-spacing: 0.18em;
     text-transform: uppercase;
-    color: var(--accent);
+    color: var(--warm);
     margin-bottom: 20px;
-    font-weight: 600;
+    font-weight: 700;
   }
   .stack-col ul { list-style: none; }
   .stack-col ul li {
@@ -1152,8 +1137,8 @@
   }
   .client-row:nth-child(odd) { padding-right: 32px; border-right: 1px solid var(--rule); }
   .client-row:nth-child(even) { padding-left: 32px; }
-  .client-row .c-name { font-family: 'Fraunces', serif; font-size: 20px; color: var(--ink); font-weight: 500; letter-spacing: -0.01em; }
-  .client-row .c-meta { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); letter-spacing: 0.06em; }
+  .client-row .c-name { font-family: 'Cormorant', Georgia, serif; font-size: 20px; color: var(--ink); font-weight: 700; letter-spacing: -0.01em; font-style: normal; }
+  .client-row .c-meta { font-family: 'Jost', sans-serif; font-size: 10px; font-style: normal; font-weight: 600; color: var(--muted); letter-spacing: 0.12em; text-transform: uppercase; }
   .client-row .c-descr { grid-column: 1 / -1; font-size: 14px; color: var(--muted); margin-top: 6px; line-height: 1.55; }
   .client-row .c-descr a { font-size: 14px; }
 
@@ -1195,26 +1180,25 @@
     position: relative;
   }
   .quote-block .q-mark {
-    font-family: 'Fraunces', serif;
+    font-family: 'Cormorant', Georgia, serif;
     font-size: 140px;
-    color: var(--warm);
+    color: var(--pink);
     line-height: 0.2;
     margin-bottom: 56px;
-    font-style: italic;
-    font-weight: 200;
-    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+    font-style: normal;
+    font-weight: 800;
+    opacity: 0.6;
   }
   .quote-block blockquote {
-    font-family: 'Fraunces', serif;
+    font-family: 'Cormorant', Georgia, serif;
     font-size: clamp(1.5rem, 3vw, 2.375rem);
-    line-height: 1.3;
+    line-height: 1.35;
     color: var(--ink);
     font-style: italic;
-    font-weight: 300;
-    letter-spacing: -0.015em;
+    font-weight: 400;
+    letter-spacing: -0.01em;
     margin-bottom: 36px;
     max-width: none;
-    font-variation-settings: 'opsz' 144, 'SOFT' 80;
   }
   .quote-block cite {
     font-style: normal;
@@ -1249,14 +1233,13 @@
     margin-bottom: 14px;
   }
   .signature {
-    font-family: 'Fraunces', serif;
+    font-family: 'Cormorant', Georgia, serif;
     font-style: italic;
-    font-weight: 300;
+    font-weight: 800;
     font-size: 62px;
     color: var(--warm);
     letter-spacing: -0.025em;
     line-height: 0.9;
-    font-variation-settings: 'opsz' 144, 'SOFT' 100, 'WONK' 1;
     display: inline-block;
     transform: rotate(-4deg);
     position: relative;
@@ -1286,7 +1269,7 @@
 
   /* =================== CTA =================== */
   .cta-block {
-    background: var(--ink);
+    background: #2D0F1E;
     color: var(--paper);
     padding: 120px 0;
     position: relative;
@@ -1299,7 +1282,7 @@
     right: -150px;
     width: 600px;
     height: 600px;
-    background: radial-gradient(circle, rgba(168, 120, 80, 0.25) 0%, transparent 60%);
+    background: radial-gradient(circle, rgba(196, 116, 138, 0.30) 0%, transparent 60%);
     pointer-events: none;
   }
   .cta-block::after {
@@ -1307,14 +1290,13 @@
     position: absolute;
     bottom: 40px;
     right: 40px;
-    font-family: 'Fraunces', serif;
+    font-family: 'Cormorant', Georgia, serif;
     font-style: italic;
     font-size: 180px;
-    color: rgba(250, 247, 240, 0.04);
+    color: rgba(253, 248, 245, 0.04);
     line-height: 0.85;
-    font-weight: 200;
+    font-weight: 800;
     letter-spacing: -0.04em;
-    font-variation-settings: 'opsz' 144, 'SOFT' 100;
     pointer-events: none;
   }
   .cta-block .container { display: grid; grid-template-columns: 180px 1fr; gap: 48px; align-items: start; position: relative; z-index: 1; }
@@ -1359,14 +1341,15 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 32px;
     padding-top: 40px;
-    border-top: 1px solid #2A2A2A;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
-    color: #888;
-    letter-spacing: 0.12em;
+    border-top: 1px solid rgba(253, 248, 245, 0.12);
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    font-style: normal;
+    color: rgba(253, 248, 245, 0.45);
+    letter-spacing: 0.14em;
     text-transform: uppercase;
   }
-  .footer-meta strong { color: var(--paper); font-weight: 500; display: block; margin-bottom: 6px; }
+  .footer-meta strong { color: var(--paper); font-weight: 700; font-style: normal; display: block; margin-bottom: 6px; }
 
   /* =================== COLOPHON (final credit) =================== */
   .colophon {
@@ -1412,7 +1395,239 @@
     font-size: 9px;
   }
 
-  /* =================== RESPONSIVE =================== */
+  /* =================== PHOTO LAYOUTS =================== */
+  /* Hero split */
+  section.hero .hero-inner {
+    display: grid;
+    grid-template-columns: 1fr 440px;
+    gap: 56px;
+    align-items: center;
+    min-height: 640px;
+  }
+  section.hero .hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  section.hero .hero-photo {
+    position: relative;
+    border-radius: 28px 28px 80px 28px;
+    overflow: hidden;
+    width: 440px;
+    height: 580px;
+    flex-shrink: 0;
+    box-shadow: 0 32px 80px -20px rgba(42,15,30,0.22);
+  }
+  section.hero .hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+    display: block;
+  }
+  section.hero .hero-photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(232,180,188,0.08) 0%, transparent 40%, rgba(45,15,30,0.18) 100%);
+    pointer-events: none;
+  }
+  /* Floating badge on photo */
+  section.hero .hero-photo .photo-badge {
+    position: absolute;
+    bottom: 28px;
+    left: 24px;
+    right: 24px;
+    background: rgba(253,251,250,0.94);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border-radius: 18px;
+    padding: 16px 20px;
+    border: 1px solid rgba(232,180,188,0.4);
+    box-shadow: 0 8px 32px -8px rgba(42,15,30,0.18);
+  }
+  section.hero .hero-photo .photo-badge .badge-top {
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--warm);
+    margin-bottom: 6px;
+  }
+  section.hero .hero-photo .photo-badge .badge-val {
+    font-family: 'Cormorant', Georgia, serif;
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--ink);
+    letter-spacing: -0.02em;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  section.hero .hero-photo .photo-badge .badge-sub {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 2px;
+    font-weight: 500;
+  }
+
+  /* About section with photo */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 400px 1fr;
+    gap: 72px;
+    align-items: start;
+  }
+  .about-photo {
+    position: relative;
+    border-radius: 24px 24px 72px 24px;
+    overflow: hidden;
+    height: 560px;
+    box-shadow: 0 24px 64px -16px rgba(42,15,30,0.18);
+  }
+  .about-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+  }
+  .about-photo-caption {
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    background: linear-gradient(0deg, rgba(45,15,30,0.72) 0%, transparent 100%);
+    padding: 48px 24px 24px;
+    color: white;
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+  .about-photo-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--pink);
+    color: var(--ink);
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 8px 14px;
+    border-radius: 100px;
+    position: absolute;
+    top: 20px; right: 20px;
+    box-shadow: 0 4px 16px -4px rgba(42,15,30,0.15);
+  }
+
+  /* Full-width photo break between sections */
+  .photo-break {
+    width: 100%;
+    height: 500px;
+    position: relative;
+    overflow: hidden;
+  }
+  .photo-break img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 40%;
+    display: block;
+  }
+  .photo-break .photo-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(45, 15, 30, 0.42);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .photo-break .photo-text {
+    text-align: center;
+    color: white;
+    padding: 0 32px;
+    max-width: 700px;
+  }
+  .photo-break .photo-text p {
+    font-family: 'Cormorant', Georgia, serif;
+    font-size: clamp(26px, 3.5vw, 44px);
+    font-weight: 600;
+    font-style: italic;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+    max-width: 22ch;
+    margin: 0 auto 14px;
+  }
+  .photo-break .photo-text span {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    opacity: 0.75;
+  }
+
+  /* Service cards with mini photos */
+  .service-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 14px;
+    margin-bottom: 24px;
+    display: block;
+    box-shadow: 0 8px 24px -8px rgba(42,15,30,0.12);
+  }
+
+  /* Testimonial with background */
+  .quote-section-with-bg {
+    position: relative;
+    overflow: hidden;
+  }
+  .quote-section-with-bg .quote-bg-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(0.08) saturate(0.3);
+  }
+  .quote-section-with-bg .quote-bg-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(45,15,30,0.95) 0%, rgba(155,79,106,0.20) 100%);
+  }
+  .quote-section-with-bg .quote-block {
+    position: relative;
+    z-index: 1;
+  }
+  .quote-section-with-bg .quote-block .q-mark {
+    color: var(--warm-soft);
+    opacity: 0.7;
+  }
+  .quote-section-with-bg .quote-block blockquote {
+    color: #fff;
+  }
+  .quote-section-with-bg .quote-block cite {
+    color: var(--warm-soft);
+  }
+
+  /* Responsive photo adjustments */
+  @media (max-width: 900px) {
+    section.hero .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+    section.hero .hero-photo { width: 100%; height: 360px; border-radius: 20px; }
+    section.hero .hero-content { padding-right: 0; }
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .about-photo { height: 320px; border-radius: 20px; }
+    .photo-break { height: 320px; }
+    .service-img { height: 160px; }
+  }
+
+
   @media (max-width: 900px) {
     body { font-size: 16px; }
     nav.top ul li:not(:last-child) { display: none; }
@@ -1437,8 +1652,7 @@
     .cta-block { padding: 72px 0; }
     .cta-block .container { grid-template-columns: 1fr; gap: 16px; }
     .footer-meta { grid-template-columns: 1fr; }
-    .samples-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
-    .sample-bubble .ring { width: 150px; height: 150px; }
+    .samples-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
   }
   @media (max-width: 520px) {
     .container { padding: 0 20px; }
@@ -1467,7 +1681,7 @@
     bottom: -0.08em;
     height: 0.22em;
     background:
-      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 18' preserveAspectRatio='none'><path d='M4,13 C80,6 160,14 240,9 C320,4 400,13 496,7' stroke='%23FF8A3D' stroke-width='3' fill='none' stroke-linecap='round'/></svg>") center/100% 100% no-repeat;
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 18' preserveAspectRatio='none'><path d='M4,13 C80,6 160,14 240,9 C320,4 400,13 496,7' stroke='%23C4748A' stroke-width='3' fill='none' stroke-linecap='round'/></svg>") center/100% 100% no-repeat;
     pointer-events: none;
     z-index: -1;
     opacity: 0.85;
@@ -1596,7 +1810,7 @@
     position: absolute;
     inset: -0.15em -0.25em;
     background:
-      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80' preserveAspectRatio='none'><path d='M10,40 Q18,12 100,10 Q186,8 193,42 Q188,72 102,72 Q12,72 10,40 Q12,12 80,10' stroke='%23FF3EA5' stroke-width='1.6' fill='none' stroke-linecap='round' opacity='0.7'/></svg>") center/100% 100% no-repeat;
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80' preserveAspectRatio='none'><path d='M10,40 Q18,12 100,10 Q186,8 193,42 Q188,72 102,72 Q12,72 10,40 Q12,12 80,10' stroke='%23C4748A' stroke-width='1.6' fill='none' stroke-linecap='round' opacity='0.7'/></svg>") center/100% 100% no-repeat;
     pointer-events: none;
     z-index: -1;
   }
@@ -1668,14 +1882,13 @@
     margin-bottom: 12pt;
   }
   section.cover .cover-title {
-    font-family: 'Fraunces', serif;
-    font-weight: 300;
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
     font-size: 52pt;
     line-height: 0.95;
     letter-spacing: -0.035em;
-    color: #1A1A18;
+    color: #2A1A1A;
     margin-bottom: 8pt;
-    font-variation-settings: 'opsz' 144, 'SOFT' 30;
   }
   section.cover .cover-title em {
     font-style: italic;
@@ -1813,27 +2026,25 @@
   .pull-interstitial::before {
     content: "\201C";
     display: block;
-    font-family: 'Fraunces', serif;
+    font-family: 'Cormorant', Georgia, serif;
     font-size: 140px;
-    color: var(--warm);
+    color: var(--pink);
     line-height: 0.3;
     margin-bottom: 24px;
-    font-weight: 300;
-    font-style: italic;
-    opacity: 0.85;
-    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+    font-weight: 800;
+    font-style: normal;
+    opacity: 0.6;
   }
   .pull-interstitial blockquote {
-    font-family: 'Fraunces', serif;
-    font-weight: 300;
+    font-family: 'Cormorant', Georgia, serif;
+    font-weight: 400;
     font-style: italic;
     font-size: clamp(28px, 3.8vw, 48px);
-    line-height: 1.25;
+    line-height: 1.3;
     color: var(--ink);
-    letter-spacing: -0.02em;
+    letter-spacing: -0.01em;
     max-width: 20ch;
     margin: 0 auto 28px;
-    font-variation-settings: 'opsz' 144, 'SOFT' 100, 'WONK' 1;
   }
   .pull-interstitial blockquote em {
     color: var(--accent);
@@ -2101,60 +2312,60 @@
       <li><a href="#experience">Experience</a></li>
       <li><a href="#clients">Clients</a></li>
       <li><span class="avail-pill"><span class="dot"></span>Available</span></li>
-      <li><a href="Jenny-Lansangan-Combined.pdf" class="cta">Download PDF</a></li>
     </ul>
   </div>
 </nav>
 
 <section class="hero" id="top">
   <div class="cursor-glow"></div>
-  <div class="monogram no-print" aria-hidden="true">
-    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-      <circle cx="100" cy="100" r="96" fill="none" stroke="#A87850" stroke-width="0.6" opacity="0.65"/>
-      <circle cx="100" cy="100" r="84" fill="none" stroke="#A87850" stroke-width="0.4" opacity="0.4" stroke-dasharray="2 4"/>
-      <text x="100" y="128" text-anchor="middle" font-family="Fraunces, serif" font-size="100" font-style="italic" font-weight="300" fill="#23314D" letter-spacing="-6" opacity="0.9">J<tspan fill="#A87850">L</tspan></text>
-      <path d="M 60 150 Q 100 162 140 150" stroke="#A87850" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.7"/>
-      <circle cx="60" cy="150" r="1.5" fill="#A87850"/>
-      <circle cx="140" cy="150" r="1.5" fill="#A87850"/>
-    </svg>
-  </div>
-  <div class="status-card">
-    <div class="row-1"><span class="dot"></span><span>Available this quarter</span></div>
-    <h5>Taking on 2 new retainer slots</h5>
-    <p>15–30 hrs/week · US · UK · EU overlap</p>
-  </div>
   <div class="container">
-    <div class="eyebrow">
-      <span class="label">Résumé · Portfolio · 2026</span>
-    </div>
-    <h1>I build the systems that let founders <em><span class="sketch-under">stop being the bottleneck</span></em> in their own business.</h1>
-    <p class="lede">Tech Project Manager and automation specialist. Sixteen years running digital projects and building the back-end that keeps them alive — for clients across the US, UK, Denmark, Canada, and the Philippines.</p>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <div class="eyebrow">
+          <span class="label">Résumé · Portfolio · 2026</span>
+        </div>
+        <h1>I build the systems that let founders <em><span class="sketch-under">stop being the bottleneck</span></em> in their own business.</h1>
+        <p class="lede">Tech Project Manager and automation specialist. Sixteen years running digital projects and building the back-end that keeps them alive — for clients across the US, UK, Denmark, Canada, and the Philippines.</p>
 
-    <div class="quick-links no-print">
-      <a href="#work" class="primary">View selected work</a>
-      <a href="#samples">Sample works →</a>
-      <a href="mailto:jhng000@gmail.com">Email me →</a>
-      <a href="https://www.linkedin.com/in/jenny-online-business-manager-project-manager/" target="_blank" rel="noopener">LinkedIn →</a>
-      <a href="Jenny-Lansangan-Combined.pdf">Download PDF →</a>
-    </div>
+        <div class="quick-links no-print">
+          <a href="#work" class="primary">View selected work</a>
+          <a href="#samples">Sample works →</a>
+          <a href="mailto:jhng000@gmail.com">Email me →</a>
+          <a href="https://www.linkedin.com/in/jenny-online-business-manager-project-manager/" target="_blank" rel="noopener">LinkedIn →</a>
+        </div>
 
-    <div class="hero-accent"></div>
-    <div class="hero-meta">
-      <div class="stat">
-        <span class="num">16<sup>yrs</sup></span>
-        <span class="txt">Running digital projects for global clients</span>
+        <div class="hero-accent"></div>
+        <div class="hero-meta">
+          <div class="stat">
+            <span class="num">16<sup>yrs</sup></span>
+            <span class="txt">Running digital projects for global clients</span>
+          </div>
+          <div class="stat">
+            <span class="num">11<sup>yrs</sup></span>
+            <span class="txt">Longest active client partnership</span>
+          </div>
+          <div class="stat">
+            <span class="num">30<sup>+</sup></span>
+            <span class="txt">WordPress &amp; Shopify sites shipped</span>
+          </div>
+          <div class="stat">
+            <span class="num">20<sup>+</sup></span>
+            <span class="txt">Author book launches coordinated</span>
+          </div>
+        </div>
       </div>
-      <div class="stat">
-        <span class="num">11<sup>yrs</sup></span>
-        <span class="txt">Longest active client partnership</span>
-      </div>
-      <div class="stat">
-        <span class="num">30<sup>+</sup></span>
-        <span class="txt">WordPress &amp; Shopify sites shipped</span>
-      </div>
-      <div class="stat">
-        <span class="num">20<sup>+</sup></span>
-        <span class="txt">Author book launches coordinated</span>
+
+      <div class="hero-photo no-print">
+        <img
+          src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=880&h=1160&q=90&fit=crop&crop=top"
+          alt="Aesthetic feminine workspace"
+          loading="eager"
+        />
+        <div class="photo-badge">
+          <div class="badge-top">✦ Now accepting clients</div>
+          <div class="badge-val">16 yrs exp.</div>
+          <div class="badge-sub">US · UK · EU · PH timezone overlap</div>
+        </div>
       </div>
     </div>
   </div>
@@ -2226,14 +2437,22 @@
       </div>
     </div>
 
-    <div class="profile-body">
-      <div class="drop">
-        <p>I'm an operations-minded project manager and marketing technologist with <strong>16+ years</strong> running digital projects for US, UK, Denmark, Canada, and Philippines-based businesses in travel, real estate, SaaS, eCommerce, coaching, publishing, and professional services.</p>
-        <p>I work in the messy space between <em>strategy</em> and <em>execution</em> — funnels that convert, automations that replace twenty hours of manual work, websites that ship on time and on brand, and project plans that survive a client handoff without wincing.</p>
+    <div class="about-grid">
+      <div class="about-photo no-print">
+        <img
+          src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?w=800&h=1120&q=90&fit=crop&crop=top"
+          alt="Aesthetic feminine workspace flatlay"
+        />
+        <div class="about-photo-caption">Available for retainer · 2026</div>
+        <div class="about-photo-tag">✦ Open to work</div>
       </div>
-      <div>
-        <p>I started on several accounts doing creative or admin support and was promoted into a client-facing PM lead on each one — which tells you how the systems I build hold up in practice. The person who runs the build from brief to launch, and keeps the creatives, devs, and ad team aligned in between.</p>
-        <p>Equally comfortable leading cross-functional teams and working solo as a technical individual contributor. Available <strong>15–30 hours/week</strong> this quarter, retainer or project, with 8+ hours of daily overlap across US Eastern, UK, and EU working hours.</p>
+      <div class="profile-body" style="grid-template-columns: 1fr; gap: 0;">
+        <div class="drop">
+          <p>I'm an operations-minded project manager and marketing technologist with <strong>16+ years</strong> running digital projects for US, UK, Denmark, Canada, and Philippines-based businesses in travel, real estate, SaaS, eCommerce, coaching, publishing, and professional services.</p>
+          <p>I work in the messy space between <em>strategy</em> and <em>execution</em> — funnels that convert, automations that replace twenty hours of manual work, websites that ship on time and on brand, and project plans that survive a client handoff without wincing.</p>
+          <p>I started on several accounts doing creative or admin support and was promoted into a client-facing PM lead on each one — which tells you how the systems I build hold up in practice. The person who runs the build from brief to launch, and keeps the creatives, devs, and ad team aligned in between.</p>
+          <p>Equally comfortable leading cross-functional teams and working solo as a technical individual contributor. Available <strong>15–30 hours/week</strong> this quarter, retainer or project, with 8+ hours of daily overlap across US Eastern, UK, and EU working hours.</p>
+        </div>
       </div>
     </div>
   </div>
@@ -2251,6 +2470,7 @@
 
     <div class="services">
       <div class="service">
+        <img class="service-img no-print" src="https://images.unsplash.com/photo-1593642632559-0c6d3fc62b89?w=600&h=400&q=90&fit=crop&crop=center" alt="Automation and systems" />
         <span class="label label-ink">Discipline 01</span>
         <h3 class="serif">Automation &amp; systems</h3>
         <p>Workflows that replace manual handoffs. CRM pipelines that actually fire. AI agents wired into the tools your team already uses.</p>
@@ -2263,6 +2483,7 @@
         </ul>
       </div>
       <div class="service">
+        <img class="service-img no-print" src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=600&h=400&q=90&fit=crop&crop=center" alt="Project management planning" />
         <span class="label label-ink">Discipline 02</span>
         <h3 class="serif">Project management</h3>
         <p>The person who runs the build from brief to launch and keeps the creatives, devs, and ad team aligned in between.</p>
@@ -2274,6 +2495,7 @@
         </ul>
       </div>
       <div class="service">
+        <img class="service-img no-print" src="https://images.unsplash.com/photo-1527689368864-3a821dbccc34?w=600&h=400&q=90&fit=crop&crop=center" alt="Websites and design" />
         <span class="label label-ink">Discipline 03</span>
         <h3 class="serif">Websites &amp; funnels</h3>
         <p>Shipped sites and conversion funnels — not just static pages. Built for speed, SEO, and handoff to your next hire.</p>
@@ -2286,6 +2508,7 @@
         </ul>
       </div>
       <div class="service">
+        <img class="service-img no-print" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600&h=400&q=90&fit=crop&crop=top" alt="Marketing operations" />
         <span class="label label-ink">Discipline 04</span>
         <h3 class="serif">Marketing operations</h3>
         <p>The unglamorous work that determines whether a launch converts — list hygiene, segment logic, attribution, post-launch reporting.</p>
@@ -2300,6 +2523,21 @@
     </div>
   </div>
 </section>
+
+<!-- Photo break -->
+<div class="photo-break no-print">
+  <img
+    src="https://images.unsplash.com/photo-1487530811015-780780fc2f35?w=1600&h=1000&q=90&fit=crop&crop=center"
+    alt="Soft feminine aesthetic"
+    style="filter: brightness(1.1) saturate(0.6);"
+  />
+  <div class="photo-overlay" style="background: rgba(253,248,245,0.82);">
+    <div class="photo-text" style="color: var(--ink);">
+      <p style="color: var(--ink); text-shadow: none;">"Sixteen years of shipping things that actually work."</p>
+      <span style="color: var(--warm);">✦ real clients · real results · real URLs ✦</span>
+    </div>
+  </div>
+</div>
 
 <section class="block" id="work">
   <div class="container">
@@ -2588,36 +2826,56 @@
     <div class="section-head">
       <span class="section-num">04 / Sample Works</span>
       <div>
-        <h2 class="section-title">See more <em>actual outputs</em> — organized by discipline, not by client.</h2>
-        <p class="section-intro">Beyond the six case studies above — these are live Drive folders of additional work so you can check the craft yourself. Branding, site design, illustration, ad creatives, and copy. Tap a circle — it opens in a new tab.</p>
+        <h2 class="section-title">See more <em>actual outputs</em> — by discipline.</h2>
+        <p class="section-intro">Live Drive folders of additional work — branding, web design, illustration, ad creatives, and copy. Click any card to open.</p>
       </div>
     </div>
 
     <div class="samples-grid no-print">
-      <a class="sample-bubble" href="https://drive.google.com/drive/folders/1ZB7z4CIkXs6Ig3qFip-jQMtcEw_ELcZJ?usp=sharing" target="_blank" rel="noopener">
-        <div class="ring"><div class="inside"><span class="glyph">B</span><div class="dots"><span></span><span></span><span></span></div></div></div>
-        <div class="discipline">Branding Design<em>01 / Identity</em></div>
-        <span class="click">Click here →</span>
+      <a class="sample-card" href="https://drive.google.com/drive/folders/1ZB7z4CIkXs6Ig3qFip-jQMtcEw_ELcZJ?usp=sharing" target="_blank" rel="noopener">
+        <img src="https://images.unsplash.com/photo-1604871000636-074fa5117945?w=400&h=533&q=90&fit=crop&crop=top" alt="Branding Design" />
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="card-num">01 / Identity</span>
+          <div class="card-title">Branding Design</div>
+          <span class="card-cta">View work →</span>
+        </div>
       </a>
-      <a class="sample-bubble" href="https://drive.google.com/drive/u/0/folders/1i1ppN5cMM6iHzZIhnGYNBLMf44Co42wN" target="_blank" rel="noopener">
-        <div class="ring"><div class="inside"><span class="glyph">W</span><div class="dots"><span></span><span></span><span></span></div></div></div>
-        <div class="discipline">Website Design<em>02 / Interfaces</em></div>
-        <span class="click">Click here →</span>
+      <a class="sample-card" href="https://drive.google.com/drive/u/0/folders/1i1ppN5cMM6iHzZIhnGYNBLMf44Co42wN" target="_blank" rel="noopener">
+        <img src="https://images.unsplash.com/photo-1527689368864-3a821dbccc34?w=400&h=533&q=90&fit=crop&crop=top" alt="Website Design" />
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="card-num">02 / Interfaces</span>
+          <div class="card-title">Website Design</div>
+          <span class="card-cta">View work →</span>
+        </div>
       </a>
-      <a class="sample-bubble" href="https://drive.google.com/drive/u/0/folders/1i1ppN5cMM6iHzZIhnGYNBLMf44Co42wN" target="_blank" rel="noopener">
-        <div class="ring"><div class="inside"><span class="glyph">I</span><div class="dots"><span></span><span></span><span></span></div></div></div>
-        <div class="discipline">Illustration<em>03 / Visual</em></div>
-        <span class="click">Click here →</span>
+      <a class="sample-card" href="https://drive.google.com/drive/u/0/folders/1i1ppN5cMM6iHzZIhnGYNBLMf44Co42wN" target="_blank" rel="noopener">
+        <img src="https://images.unsplash.com/photo-1579541814924-49fef17c5be5?w=400&h=533&q=90&fit=crop&crop=top" alt="Illustration" />
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="card-num">03 / Visual</span>
+          <div class="card-title">Illustration</div>
+          <span class="card-cta">View work →</span>
+        </div>
       </a>
-      <a class="sample-bubble" href="https://drive.google.com/drive/folders/1s3-wkiqVhMQQZ8Sfr3aGtf0D4OhlpDnU?usp=sharing" target="_blank" rel="noopener">
-        <div class="ring"><div class="inside"><span class="glyph">A</span><div class="dots"><span></span><span></span><span></span></div></div></div>
-        <div class="discipline">Ad Creatives<em>04 / Performance</em></div>
-        <span class="click">Click here →</span>
+      <a class="sample-card" href="https://drive.google.com/drive/folders/1s3-wkiqVhMQQZ8Sfr3aGtf0D4OhlpDnU?usp=sharing" target="_blank" rel="noopener">
+        <img src="https://images.unsplash.com/photo-1533929736458-ca588d08c8be?w=400&h=533&q=90&fit=crop&crop=top" alt="Ad Creatives" />
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="card-num">04 / Performance</span>
+          <div class="card-title">Ad Creatives</div>
+          <span class="card-cta">View work →</span>
+        </div>
       </a>
-      <a class="sample-bubble" href="https://drive.google.com/drive/folders/16ts4rlrnTa39tSSIDvbtXu-WQIr8gsv2?usp=drive_link" target="_blank" rel="noopener">
-        <div class="ring"><div class="inside"><span class="glyph">C</span><div class="dots"><span></span><span></span><span></span></div></div></div>
-        <div class="discipline">Copy<em>05 / Words</em></div>
-        <span class="click">Click here →</span>
+      <a class="sample-card" href="https://drive.google.com/drive/folders/16ts4rlrnTa39tSSIDvbtXu-WQIr8gsv2?usp=drive_link" target="_blank" rel="noopener">
+        <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=400&h=533&q=90&fit=crop&crop=top" alt="Copy" />
+        <div class="card-overlay"></div>
+        <div class="card-content">
+          <span class="card-num">05 / Words</span>
+          <div class="card-title">Copywriting</div>
+          <span class="card-cta">View work →</span>
+        </div>
       </a>
     </div>
 
@@ -2946,7 +3204,9 @@
   </div>
 </section>
 
-<section class="block" style="padding: 140px 0; background: var(--paper-blush);">
+<section class="block quote-section-with-bg" style="padding: 140px 0; background: var(--paper-blush);">
+  <img class="quote-bg-img no-print" src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=1600&h=900&q=85&fit=crop&crop=center" alt="" aria-hidden="true" />
+  <div class="quote-bg-overlay no-print"></div>
   <div class="container">
     <div class="quote-block">
       <div class="q-mark">"</div>
@@ -2955,6 +3215,21 @@
     </div>
   </div>
 </section>
+
+<!-- Photo break before CTA -->
+<div class="photo-break no-print" style="height: 420px;">
+  <img
+    src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=1600&h=840&q=90&fit=crop&crop=center"
+    alt="Soft pink flowers"
+    style="filter: brightness(1.05) saturate(0.9);"
+  />
+  <div class="photo-overlay" style="background: rgba(253,248,245,0.78);">
+    <div class="photo-text" style="color: var(--ink);">
+      <p style="color: var(--ink); text-shadow: none;">Ready to build something that lasts?</p>
+      <span style="color: var(--warm);">✦ 2 retainer slots open this quarter ✦</span>
+    </div>
+  </div>
+</div>
 
 <section class="cta-block" id="contact">
   <div class="container">
@@ -2966,7 +3241,6 @@
       <div class="cta-links">
         <a href="mailto:jhng000@gmail.com" class="primary">Email me →</a>
         <a href="https://www.linkedin.com/in/jenny-online-business-manager-project-manager/" target="_blank" rel="noopener">LinkedIn →</a>
-        <a href="Jenny-Lansangan-Combined.pdf">Download PDF →</a>
       </div>
 
       <div class="sign-row" style="display: flex; align-items: center; gap: 44px; flex-wrap: wrap; margin-bottom: 48px;">
