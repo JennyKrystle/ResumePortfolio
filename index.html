@@ -1,0 +1,3067 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Jenny Lansangan — Tech Project Manager &amp; Automation Specialist</title>
+<meta name="description" content="Interactive résumé and portfolio. Sixteen years running digital projects and building the back-end systems, websites, and funnels that let agency owners, coaches, and founders stop being the bottleneck." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  /* ================================================================
+     JENNY LANSANGAN — Combined Résumé & Portfolio
+     Typography: Fraunces (display serif) + Inter (body) + JetBrains Mono (meta)
+     Approach: editorial, generous whitespace, quiet confidence.
+     Same file renders as a polished site on screen, and as a clean
+     multi-page document when printed to PDF.
+     ================================================================ */
+
+  :root {
+    --paper: #FAF7F0;
+    --paper-warm: #F3EBDA;
+    --paper-blush: #F5E6DC;
+    --paper-deep: #EDE4D1;
+    --ink: #1A1A18;
+    --ink-soft: #3A3835;
+    --muted: #6E6B65;
+    --muted-soft: #9A9A95;
+    --rule: #E0DBD0;
+    --rule-strong: #C5BFAE;
+    --accent: #23314D;
+    --accent-soft: #ECEDF2;
+    --warm: #A87850;
+    --warm-soft: #E6C7A8;
+    --pink: #FF3EA5;
+    --pink-soft: #FFB8D9;
+    --orange: #FF8A3D;
+    --highlight: #FFF4D9;
+    --radius: 4px;
+    --container: 1180px;
+    --ease: cubic-bezier(.4,0,.2,1);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--ink-soft);
+    background: var(--paper);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  .serif { font-family: 'Fraunces', Georgia, serif; font-variation-settings: 'SOFT' 30, 'WONK' 0; }
+  .mono  { font-family: 'JetBrains Mono', ui-monospace, Menlo, monospace; }
+
+  h1, h2, h3, h4 {
+    font-family: 'Fraunces', Georgia, serif;
+    color: var(--ink);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+    font-variation-settings: 'SOFT' 30, 'WONK' 0;
+  }
+  h1 { font-size: clamp(2.75rem, 7vw, 5.25rem); font-weight: 300; }
+  h2 { font-size: clamp(2rem, 4vw, 3.25rem); font-weight: 400; }
+  h3 { font-size: clamp(1.375rem, 2.5vw, 1.875rem); font-weight: 500; }
+  h4 { font-size: 1.125rem; font-weight: 600; letter-spacing: 0; font-family: 'Inter', sans-serif; color: var(--ink); }
+
+  p { margin-bottom: 1em; max-width: 68ch; }
+  p:last-child { margin-bottom: 0; }
+
+  a {
+    color: var(--ink);
+    text-decoration: none;
+    border-bottom: 1px solid var(--rule-strong);
+    transition: border-color .2s var(--ease), color .2s var(--ease);
+  }
+  a:hover { border-color: var(--accent); color: var(--accent); }
+
+  .label {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-weight: 500;
+  }
+  .label-ink { color: var(--ink); }
+  .label-accent { color: var(--accent); }
+
+  .container {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+
+  .rule { height: 1px; background: var(--rule); border: 0; width: 100%; }
+
+  /* =================== AVAILABILITY PULSE (shared) =================== */
+  @keyframes pulse-dot {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.55); }
+    50%      { box-shadow: 0 0 0 8px rgba(22, 163, 74, 0); }
+  }
+  @keyframes marquee-scroll {
+    0%   { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+  }
+
+  /* =================== NAV =================== */
+  nav.top {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(250, 250, 247, 0.92);
+    backdrop-filter: saturate(140%) blur(12px);
+    -webkit-backdrop-filter: saturate(140%) blur(12px);
+    border-bottom: 1px solid var(--rule);
+  }
+  nav.top .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 32px;
+    max-width: var(--container);
+    margin: 0 auto;
+  }
+  nav.top .brand {
+    font-family: 'Fraunces', serif;
+    font-weight: 500;
+    font-size: 18px;
+    letter-spacing: -0.01em;
+    border: none;
+    color: var(--ink);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  nav.top .brand::before {
+    content: "";
+    width: 8px;
+    height: 8px;
+    background: var(--accent);
+    border-radius: 50%;
+  }
+  nav.top ul {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+    align-items: center;
+  }
+  nav.top a { border: none; font-size: 14px; color: var(--muted); font-weight: 500; position: relative; }
+  nav.top a:hover { color: var(--ink); }
+  nav.top a:not(.cta):not(.brand):not(.avail-pill)::after {
+    content: "";
+    position: absolute;
+    left: 0; right: 0;
+    bottom: -4px;
+    height: 1px;
+    background: var(--warm);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform .3s var(--ease);
+  }
+  nav.top a:not(.cta):not(.brand):not(.avail-pill):hover::after { transform: scaleX(1); }
+  nav.top .avail-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    color: var(--ink);
+    text-transform: uppercase;
+    padding: 6px 14px 6px 12px;
+    border-radius: 100px;
+    background: rgba(22, 163, 74, 0.07);
+    border: 1px solid rgba(22, 163, 74, 0.35);
+    font-weight: 500;
+  }
+  nav.top .avail-pill .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #16A34A;
+    animation: pulse-dot 2.2s ease-out infinite;
+  }
+  nav.top .cta {
+    border: 1px solid var(--ink);
+    padding: 8px 16px;
+    border-radius: 100px;
+    color: var(--ink);
+    font-weight: 500;
+    font-size: 13px;
+  }
+  nav.top .cta:hover { background: var(--ink); color: var(--paper); }
+
+  /* =================== HERO =================== */
+  section.hero {
+    padding: 96px 0 80px;
+    border-bottom: 1px solid var(--rule);
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(ellipse at top right, rgba(168, 120, 80, 0.08) 0%, transparent 55%),
+      radial-gradient(ellipse at bottom left, rgba(35, 49, 77, 0.05) 0%, transparent 55%);
+  }
+  section.hero::after {
+    content: "JL";
+    position: absolute;
+    right: -20px;
+    bottom: -80px;
+    font-family: 'Fraunces', serif;
+    font-size: 520px;
+    font-weight: 200;
+    font-style: italic;
+    color: rgba(35, 49, 77, 0.04);
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+    line-height: 0.85;
+    pointer-events: none;
+    letter-spacing: -0.08em;
+  }
+  /* Cursor-reactive spotlight layered inside hero */
+  section.hero .cursor-glow {
+    position: absolute;
+    top: 0; left: 0;
+    right: 0; bottom: 0;
+    background: radial-gradient(
+      circle 360px at var(--mx, 70%) var(--my, 30%),
+      rgba(168, 120, 80, 0.12) 0%,
+      rgba(255, 62, 165, 0.04) 40%,
+      transparent 75%
+    );
+    pointer-events: none;
+    transition: background .25s var(--ease);
+    z-index: 0;
+  }
+  section.hero .container { position: relative; z-index: 1; }
+  section.hero .status-card {
+    position: absolute;
+    top: 96px;
+    right: 40px;
+    z-index: 2;
+    background: rgba(250, 247, 240, 0.85);
+    backdrop-filter: blur(10px) saturate(140%);
+    -webkit-backdrop-filter: blur(10px) saturate(140%);
+    border: 1px solid var(--rule-strong);
+    border-radius: 14px;
+    padding: 16px 20px;
+    min-width: 220px;
+    box-shadow: 0 16px 40px -14px rgba(26, 26, 24, 0.12);
+    transition: transform .4s var(--ease), box-shadow .4s var(--ease);
+  }
+  section.hero .status-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 22px 56px -12px rgba(26, 26, 24, 0.20);
+  }
+  section.hero .status-card .row-1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  section.hero .status-card .dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: #16A34A;
+    animation: pulse-dot 2.2s ease-out infinite;
+  }
+  section.hero .status-card .row-1 span {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink);
+    font-weight: 600;
+  }
+  section.hero .status-card h5 {
+    font-family: 'Fraunces', serif;
+    font-size: 18px;
+    color: var(--ink);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    margin-bottom: 4px;
+    line-height: 1.25;
+    font-variation-settings: 'opsz' 144, 'SOFT' 60;
+  }
+  section.hero .status-card p {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin: 0;
+    line-height: 1.45;
+    letter-spacing: 0.005em;
+  }
+  section.hero .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 40px;
+  }
+  section.hero .eyebrow::before {
+    content: "";
+    width: 48px;
+    height: 1px;
+    background: var(--warm);
+  }
+  section.hero .eyebrow .label { color: var(--warm); }
+  section.hero h1 {
+    max-width: 18ch;
+    margin-bottom: 30px;
+    font-variation-settings: 'opsz' 144, 'SOFT' 30;
+  }
+  section.hero h1 em {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--accent);
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+  }
+  section.hero .lede {
+    font-size: 20px;
+    line-height: 1.55;
+    max-width: 60ch;
+    color: var(--ink-soft);
+    margin-bottom: 36px;
+  }
+  section.hero .lede strong {
+    color: var(--ink);
+    font-weight: 500;
+    border-bottom: 1px solid var(--warm-soft);
+  }
+  section.hero .quick-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 72px;
+  }
+  section.hero .quick-links a {
+    font-size: 14px;
+    padding: 12px 22px;
+    border: 1px solid var(--rule-strong);
+    border-radius: 100px;
+    font-weight: 500;
+    color: var(--ink);
+  }
+  section.hero .quick-links a.primary {
+    background: var(--ink);
+    color: var(--paper);
+    border-color: var(--ink);
+  }
+  section.hero .quick-links a.primary:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--paper);
+  }
+  section.hero .quick-links a:hover { border-color: var(--ink); }
+
+  section.hero .hero-accent {
+    width: 72px;
+    height: 5px;
+    background: var(--warm);
+    margin-bottom: 44px;
+    margin-top: 16px;
+  }
+  section.hero .hero-meta {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    padding-top: 28px;
+    border-top: 1px solid var(--rule-strong);
+  }
+  section.hero .stat {
+    padding-right: 16px;
+  }
+  section.hero .stat .num {
+    font-family: 'Fraunces', serif;
+    font-size: 52px;
+    font-weight: 300;
+    color: var(--accent);
+    line-height: 1;
+    letter-spacing: -0.03em;
+    display: block;
+    margin-bottom: 10px;
+    font-variation-settings: 'opsz' 144, 'SOFT' 30;
+  }
+  section.hero .stat .num sup { font-size: 18px; color: var(--warm); font-weight: 400; }
+  section.hero .stat .txt { color: var(--muted); font-size: 13px; max-width: 22ch; line-height: 1.5; }
+
+  /* =================== CLIENT MARQUEE =================== */
+  .marquee {
+    background: var(--paper);
+    border-bottom: 1px solid var(--rule);
+    padding: 28px 0;
+    overflow: hidden;
+    position: relative;
+  }
+  .marquee::before,
+  .marquee::after {
+    content: "";
+    position: absolute;
+    top: 0; bottom: 0;
+    width: 140px;
+    pointer-events: none;
+    z-index: 2;
+  }
+  .marquee::before { left: 0; background: linear-gradient(to right, var(--paper) 0%, transparent 100%); }
+  .marquee::after  { right: 0; background: linear-gradient(to left, var(--paper) 0%, transparent 100%); }
+  .marquee-inner {
+    display: flex;
+    align-items: center;
+    gap: 56px;
+    width: max-content;
+    animation: marquee-scroll 44s linear infinite;
+  }
+  .marquee:hover .marquee-inner { animation-play-state: paused; }
+  .marquee-item {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    font-weight: 400;
+    color: var(--ink-soft);
+    letter-spacing: -0.01em;
+    white-space: nowrap;
+    font-variation-settings: 'opsz' 144, 'SOFT' 40;
+  }
+  .marquee-item em {
+    font-style: italic;
+    color: var(--warm);
+    font-weight: 400;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+  }
+  .marquee-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--warm);
+    flex-shrink: 0;
+  }
+  .marquee-eyebrow {
+    max-width: var(--container);
+    margin: 0 auto;
+    padding: 0 32px 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .marquee-eyebrow::before {
+    content: "";
+    width: 48px;
+    height: 1px;
+    background: var(--warm);
+  }
+  .marquee-eyebrow .label { color: var(--warm); font-weight: 500; }
+
+  /* =================== SECTION ORNAMENT =================== */
+  .ornament {
+    text-align: center;
+    padding: 56px 0;
+    background: var(--paper);
+    position: relative;
+  }
+  .ornament .mark {
+    display: inline-block;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 22px;
+    color: var(--warm);
+    line-height: 1;
+    letter-spacing: 0.8em;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+    padding-left: 0.8em;
+  }
+
+  /* =================== AT-A-GLANCE =================== */
+  section.glance {
+    padding: 96px 0;
+    background: var(--accent);
+    color: var(--paper);
+    border-bottom: 1px solid var(--rule);
+    position: relative;
+    overflow: hidden;
+  }
+  section.glance::before {
+    content: "How I work";
+    position: absolute;
+    top: 40px;
+    right: 32px;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 18px;
+    color: rgba(250, 247, 240, 0.35);
+    letter-spacing: -0.01em;
+  }
+  section.glance::after {
+    content: "";
+    position: absolute;
+    bottom: -200px;
+    left: -200px;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(168, 120, 80, 0.18) 0%, transparent 65%);
+    pointer-events: none;
+  }
+  section.glance .container { position: relative; z-index: 1; }
+  .glance-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1px;
+    background: rgba(250, 247, 240, 0.12);
+    border: 1px solid rgba(250, 247, 240, 0.18);
+  }
+  .glance-cell {
+    background: var(--accent);
+    padding: 40px 30px;
+    position: relative;
+    transition: background .3s var(--ease);
+  }
+  .glance-cell:hover { background: #2C3D62; }
+  .glance-cell .num-mono {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--warm-soft);
+    letter-spacing: 0.22em;
+    display: block;
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+  .glance-cell h4 {
+    font-family: 'Fraunces', serif;
+    font-weight: 400;
+    font-size: 22px;
+    margin-bottom: 16px;
+    letter-spacing: -0.015em;
+    color: var(--paper);
+    line-height: 1.25;
+    font-variation-settings: 'opsz' 144, 'SOFT' 50;
+  }
+  .glance-cell p {
+    font-size: 13.5px;
+    color: rgba(250, 247, 240, 0.72);
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  /* =================== BLOCK / SECTION =================== */
+  section.block {
+    padding: 120px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  section.block.alt { background: var(--paper-warm); }
+  section.block.alt-deep { background: var(--paper-deep); }
+  .section-head {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    gap: 40px;
+    margin-bottom: 72px;
+    align-items: start;
+  }
+  .section-head .section-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.28em;
+    color: var(--muted);
+    padding-top: 14px;
+    border-top: 1px solid var(--ink);
+    display: inline-block;
+    min-width: 90px;
+    font-weight: 500;
+  }
+  .section-head .section-num::before {
+    content: "§ ";
+    color: var(--warm);
+    font-weight: 600;
+  }
+  .section-head .section-title {
+    margin: 0;
+    font-variation-settings: 'opsz' 144, 'SOFT' 40;
+  }
+  .section-head .section-title em {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--accent);
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+  }
+  .section-head .section-intro {
+    margin-top: 22px;
+    max-width: 58ch;
+    font-size: 18px;
+    line-height: 1.55;
+    color: var(--ink-soft);
+  }
+  .section-head .section-intro em {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    color: var(--warm);
+  }
+
+  /* =================== PROFILE =================== */
+  .profile-body {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+  }
+  @media screen {
+    .profile-body .drop > p:first-child::first-letter {
+      font-family: 'Fraunces', serif;
+      font-weight: 300;
+      font-size: 92px;
+      line-height: 0.85;
+      float: left;
+      padding: 6px 14px 0 0;
+      color: var(--accent);
+      font-style: normal;
+      font-variation-settings: 'opsz' 144, 'SOFT' 30;
+      letter-spacing: -0.04em;
+    }
+  }
+  .profile-body p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    margin-bottom: 1.1em;
+  }
+  .profile-body em {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    color: var(--accent);
+    font-weight: 400;
+  }
+  .profile-body strong { color: var(--ink); font-weight: 600; }
+
+  /* =================== SERVICES =================== */
+  .services {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--rule);
+  }
+  .service {
+    padding: 40px 40px 40px 0;
+    border-bottom: 1px solid var(--rule);
+    border-right: 1px solid var(--rule);
+  }
+  .service:nth-child(2n) { padding-right: 0; padding-left: 40px; border-right: none; }
+  .service:nth-last-child(-n+2) { border-bottom: none; }
+  .service .label { margin-bottom: 16px; display: block; }
+  .service h3 { margin-bottom: 16px; }
+  .service > p { font-size: 15px; color: var(--muted); margin-bottom: 16px; }
+  .service ul { list-style: none; margin-top: 14px; }
+  .service ul li {
+    padding: 4px 0;
+    color: var(--ink-soft);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.02em;
+  }
+
+  /* =================== CASE STUDIES =================== */
+  .case {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 56px;
+    padding: 80px 0;
+    border-bottom: 1px solid var(--rule);
+    position: relative;
+  }
+  .case:last-of-type { border-bottom: none; padding-bottom: 40px; }
+  .case::before {
+    content: attr(data-ghost);
+    position: absolute;
+    top: 20px;
+    right: -10px;
+    font-family: 'Fraunces', serif;
+    font-size: 280px;
+    font-weight: 200;
+    color: rgba(35, 49, 77, 0.045);
+    font-variation-settings: 'opsz' 144, 'SOFT' 30;
+    line-height: 0.8;
+    pointer-events: none;
+    letter-spacing: -0.06em;
+    z-index: 0;
+  }
+  .case > * { position: relative; z-index: 1; }
+  .case .case-meta .num {
+    font-family: 'Fraunces', serif;
+    font-size: 64px;
+    font-weight: 200;
+    color: var(--accent);
+    letter-spacing: -0.03em;
+    line-height: 1;
+    display: block;
+    margin-bottom: 8px;
+    font-variation-settings: 'opsz' 144, 'SOFT' 50;
+  }
+  .case .case-meta .num::after {
+    content: "";
+    display: block;
+    width: 36px;
+    height: 2px;
+    background: var(--warm);
+    margin-top: 16px;
+    margin-bottom: 28px;
+  }
+  .case .case-meta .m-row { margin-bottom: 20px; }
+  .case .case-meta .m-row .m-key {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--warm);
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+  }
+  .case .case-meta .m-row .m-val {
+    font-size: 13.5px;
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  .case .case-meta .m-row .m-val a { font-size: 13.5px; }
+  /* Stack value rendered as chips when .m-row has data-chips */
+  .case .case-meta .m-row[data-chips] .m-val {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px 5px;
+    margin-top: 2px;
+  }
+  .case .case-meta .m-row[data-chips] .m-val .chip {
+    display: inline-flex;
+    align-items: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.04em;
+    color: var(--ink);
+    padding: 3px 9px;
+    background: var(--paper-warm);
+    border: 1px solid var(--rule-strong);
+    border-radius: 100px;
+    line-height: 1.4;
+    transition: background .2s var(--ease), border-color .2s var(--ease);
+  }
+  .case .case-meta .m-row[data-chips] .m-val .chip:hover {
+    background: var(--accent);
+    color: var(--paper);
+    border-color: var(--accent);
+  }
+
+  .case h3 {
+    margin-bottom: 16px;
+    font-size: clamp(1.625rem, 2.8vw, 2.125rem);
+    font-weight: 400;
+    font-variation-settings: 'opsz' 144, 'SOFT' 40;
+  }
+  .case .client {
+    color: var(--ink-soft);
+    font-size: 16px;
+    margin-bottom: 40px;
+    font-style: italic;
+    font-family: 'Fraunces', serif;
+    line-height: 1.55;
+    max-width: 62ch;
+    font-weight: 300;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+  }
+  .case .pull-quote {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 20px;
+    line-height: 1.45;
+    color: var(--accent);
+    font-weight: 300;
+    max-width: 58ch;
+    margin: 32px 0 8px;
+    padding: 20px 0 20px 28px;
+    border-left: 3px solid var(--warm);
+    letter-spacing: -0.01em;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+  }
+  .case .case-body > div + div { margin-top: 28px; }
+  .case .case-body h4 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 12px;
+    font-weight: 600;
+  }
+  .case .case-body p {
+    font-size: 16px;
+    color: var(--ink-soft);
+    max-width: 64ch;
+    line-height: 1.65;
+  }
+  .case .case-body ul { list-style: none; margin-top: 8px; }
+  .case .case-body ul li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: var(--ink-soft);
+    max-width: 64ch;
+    line-height: 1.55;
+  }
+  .case .case-body ul li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+  .case .outcome {
+    margin-top: 36px;
+    padding: 28px 32px;
+    background: linear-gradient(135deg, var(--accent-soft) 0%, var(--paper-blush) 100%);
+    border-left: 3px solid var(--warm);
+    max-width: 64ch;
+    position: relative;
+  }
+  .case .outcome::before {
+    content: "→";
+    position: absolute;
+    top: 22px;
+    right: 24px;
+    font-family: 'Fraunces', serif;
+    font-size: 28px;
+    color: var(--warm);
+    font-weight: 300;
+  }
+  .case .outcome h4 { color: var(--accent); margin-bottom: 8px; }
+  .case .outcome p { font-size: 15.5px; margin-bottom: 0; color: var(--ink); line-height: 1.6; }
+
+  .case .case-actions {
+    margin-top: 32px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .case .case-actions a {
+    font-size: 13px;
+    padding: 10px 18px;
+    border: 1px solid var(--rule-strong);
+    border-radius: 100px;
+    color: var(--ink);
+    font-weight: 500;
+    transition: all .2s var(--ease);
+  }
+  .case .case-actions a:hover {
+    background: var(--ink);
+    color: var(--paper);
+    border-color: var(--ink);
+  }
+  .case .case-actions a.primary {
+    background: var(--accent);
+    color: var(--paper);
+    border-color: var(--accent);
+  }
+  .case .case-actions a.primary:hover {
+    background: var(--ink);
+    border-color: var(--ink);
+  }
+
+  /* =================== SAMPLE WORKS (DISCIPLINE BUBBLES) =================== */
+  section.samples {
+    background: #121621;
+    color: var(--paper);
+    padding: 130px 0 140px;
+    position: relative;
+    overflow: hidden;
+    border-bottom: 1px solid var(--rule);
+  }
+  section.samples::before {
+    content: "";
+    position: absolute;
+    top: -250px;
+    right: -200px;
+    width: 640px;
+    height: 640px;
+    background: radial-gradient(circle, rgba(255, 62, 165, 0.22) 0%, rgba(255, 138, 61, 0.10) 40%, transparent 70%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  section.samples::after {
+    content: "";
+    position: absolute;
+    bottom: -280px;
+    left: -220px;
+    width: 640px;
+    height: 640px;
+    background: radial-gradient(circle, rgba(35, 49, 77, 0.55) 0%, rgba(255, 62, 165, 0.08) 45%, transparent 72%);
+    pointer-events: none;
+    z-index: 0;
+  }
+  section.samples .container { position: relative; z-index: 1; }
+  section.samples .section-head .section-num {
+    color: rgba(250, 247, 240, 0.6);
+    border-top-color: rgba(250, 247, 240, 0.35);
+  }
+  section.samples .section-head .section-num::before { color: var(--pink); }
+  section.samples .section-title { color: var(--paper); }
+  section.samples .section-title em { color: var(--pink-soft); font-variation-settings: 'opsz' 144, 'SOFT' 100; }
+  section.samples .section-intro { color: rgba(250, 247, 240, 0.75); }
+  section.samples .section-intro em { color: var(--pink); font-style: italic; }
+
+  .samples-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 28px;
+    margin-top: 20px;
+  }
+  .sample-bubble {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: none;
+    color: var(--paper);
+    text-decoration: none;
+    padding: 6px 4px 0;
+    transition: transform .5s var(--ease);
+  }
+  .sample-bubble:hover { transform: translateY(-6px); color: var(--paper); border: none; }
+  .sample-bubble .ring {
+    position: relative;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    padding: 5px;
+    background: conic-gradient(from 120deg, var(--pink), var(--orange), #FFD89A, var(--pink-soft), var(--pink));
+    box-shadow: 0 18px 48px -12px rgba(255, 62, 165, 0.38);
+    transition: transform .8s var(--ease), box-shadow .4s var(--ease);
+  }
+  .sample-bubble:hover .ring {
+    transform: rotate(180deg) scale(1.03);
+    box-shadow: 0 22px 60px -10px rgba(255, 62, 165, 0.55);
+  }
+  .sample-bubble .ring::before {
+    content: "";
+    position: absolute;
+    inset: 5px;
+    border-radius: 50%;
+    background: #1A1F2E;
+  }
+  .sample-bubble .ring .inside {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: radial-gradient(circle at 30% 30%, rgba(255, 62, 165, 0.14), transparent 60%), #1A1F2E;
+    transition: transform .8s var(--ease);
+  }
+  .sample-bubble:hover .ring .inside { transform: rotate(-180deg); }
+  .sample-bubble .ring .inside .glyph {
+    font-family: 'Fraunces', serif;
+    font-size: 52px;
+    font-weight: 300;
+    line-height: 1;
+    color: var(--paper);
+    font-variation-settings: 'opsz' 144, 'SOFT' 80;
+    letter-spacing: -0.04em;
+  }
+  .sample-bubble .ring .inside .dots {
+    display: flex;
+    gap: 6px;
+  }
+  .sample-bubble .ring .inside .dots span {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    background: #FFD89A;
+    opacity: 0.85;
+  }
+  .sample-bubble .discipline {
+    margin-top: 24px;
+    font-family: 'Fraunces', serif;
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--paper);
+    letter-spacing: -0.005em;
+    line-height: 1.2;
+    font-variation-settings: 'opsz' 144, 'SOFT' 40;
+  }
+  .sample-bubble .discipline em {
+    display: block;
+    font-family: 'JetBrains Mono', monospace;
+    font-style: normal;
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    color: var(--pink-soft);
+    margin-top: 6px;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  .sample-bubble .click {
+    margin-top: 18px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 9px 18px;
+    border-radius: 100px;
+    background: linear-gradient(135deg, var(--pink) 0%, var(--orange) 100%);
+    color: var(--paper);
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-weight: 500;
+    transition: transform .3s var(--ease), box-shadow .3s var(--ease);
+  }
+  .sample-bubble:hover .click {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px -6px rgba(255, 62, 165, 0.55);
+  }
+
+  /* Print-only flat list of sample folders */
+  .samples-flat {
+    display: none;
+    margin-top: 18px;
+  }
+  .samples-flat .sf-row {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 18pt;
+    padding: 8pt 0;
+    border-bottom: 0.5pt solid #E4E2DB;
+    font-size: 9.5pt;
+  }
+  .samples-flat .sf-row:last-child { border-bottom: none; }
+  .samples-flat .sf-key {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 8.5pt;
+    letter-spacing: 0.18em;
+    color: #A87850;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+  .samples-flat .sf-val { color: #1B2951; word-break: break-all; }
+
+  /* =================== EXPERIENCE TIMELINE =================== */
+  .timeline {
+    display: grid;
+    gap: 0;
+  }
+  .role {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 48px;
+    padding: 44px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .role:last-child { border-bottom: none; padding-bottom: 0; }
+  .role .role-date {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding-top: 6px;
+    font-weight: 500;
+  }
+  .role .role-title {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    color: var(--ink);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+    margin-bottom: 4px;
+  }
+  .role .role-client {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    color: var(--accent);
+    margin-bottom: 18px;
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+  .role ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  .role ul li {
+    position: relative;
+    padding-left: 20px;
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: var(--ink-soft);
+    line-height: 1.55;
+    max-width: 68ch;
+  }
+  .role ul li:last-child { margin-bottom: 0; }
+  .role ul li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+  }
+
+  /* =================== STACK =================== */
+  .stack {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 2px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+  }
+  .stack-col {
+    background: var(--paper);
+    padding: 32px;
+  }
+  .stack-col h4 {
+    font-size: 12px;
+    font-family: 'JetBrains Mono', monospace;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 20px;
+    font-weight: 600;
+  }
+  .stack-col ul { list-style: none; }
+  .stack-col ul li {
+    padding: 8px 0;
+    font-size: 14px;
+    color: var(--ink-soft);
+    border-bottom: 1px dashed var(--rule);
+  }
+  .stack-col ul li:last-child { border-bottom: none; }
+
+  /* =================== CLIENTS =================== */
+  .clients-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+    border-top: 1px solid var(--rule);
+  }
+  .client-row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: baseline;
+    padding: 28px 0;
+    border-bottom: 1px solid var(--rule);
+  }
+  .client-row:nth-child(odd) { padding-right: 32px; border-right: 1px solid var(--rule); }
+  .client-row:nth-child(even) { padding-left: 32px; }
+  .client-row .c-name { font-family: 'Fraunces', serif; font-size: 20px; color: var(--ink); font-weight: 500; letter-spacing: -0.01em; }
+  .client-row .c-meta { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); letter-spacing: 0.06em; }
+  .client-row .c-descr { grid-column: 1 / -1; font-size: 14px; color: var(--muted); margin-top: 6px; line-height: 1.55; }
+  .client-row .c-descr a { font-size: 14px; }
+
+  /* =================== EDUCATION STRIP =================== */
+  .edu {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 48px;
+    padding-top: 48px;
+    margin-top: 48px;
+    border-top: 1px solid var(--rule);
+  }
+  .edu .edu-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 500;
+    padding-top: 6px;
+  }
+  .edu .edu-title {
+    font-family: 'Fraunces', serif;
+    font-size: 22px;
+    color: var(--ink);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    margin-bottom: 4px;
+  }
+  .edu .edu-school { font-size: 14px; color: var(--muted); margin-bottom: 4px; }
+  .edu .edu-dates { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); letter-spacing: 0.12em; }
+
+  /* =================== QUOTE =================== */
+  .quote-block {
+    max-width: 920px;
+    margin: 0 auto;
+    text-align: center;
+    padding: 60px 0;
+    position: relative;
+  }
+  .quote-block .q-mark {
+    font-family: 'Fraunces', serif;
+    font-size: 140px;
+    color: var(--warm);
+    line-height: 0.2;
+    margin-bottom: 56px;
+    font-style: italic;
+    font-weight: 200;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+  }
+  .quote-block blockquote {
+    font-family: 'Fraunces', serif;
+    font-size: clamp(1.5rem, 3vw, 2.375rem);
+    line-height: 1.3;
+    color: var(--ink);
+    font-style: italic;
+    font-weight: 300;
+    letter-spacing: -0.015em;
+    margin-bottom: 36px;
+    max-width: none;
+    font-variation-settings: 'opsz' 144, 'SOFT' 80;
+  }
+  .quote-block cite {
+    font-style: normal;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .quote-block cite::before {
+    content: "";
+    display: inline-block;
+    width: 24px;
+    height: 1px;
+    background: var(--warm);
+    vertical-align: middle;
+    margin-right: 14px;
+  }
+
+  /* =================== SIGNATURE =================== */
+  .sign-block {
+    display: inline-block;
+    padding-top: 18px;
+  }
+  .sign-block .sign-lead {
+    display: block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: #9A9A95;
+    margin-bottom: 14px;
+  }
+  .signature {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 62px;
+    color: var(--warm);
+    letter-spacing: -0.025em;
+    line-height: 0.9;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100, 'WONK' 1;
+    display: inline-block;
+    transform: rotate(-4deg);
+    position: relative;
+  }
+  .signature::after {
+    content: "";
+    position: absolute;
+    left: 4%;
+    right: 8%;
+    bottom: -6px;
+    height: 2px;
+    background: var(--warm);
+    opacity: 0.35;
+    border-radius: 2px;
+    transform: rotate(1.5deg) skewX(-6deg);
+  }
+  .sign-block .sign-title {
+    display: block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: #C4C2BC;
+    margin-top: 22px;
+    transform: translateX(4px);
+  }
+
+  /* =================== CTA =================== */
+  .cta-block {
+    background: var(--ink);
+    color: var(--paper);
+    padding: 120px 0;
+    position: relative;
+    overflow: hidden;
+  }
+  .cta-block::before {
+    content: "";
+    position: absolute;
+    top: -200px;
+    right: -150px;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(168, 120, 80, 0.25) 0%, transparent 60%);
+    pointer-events: none;
+  }
+  .cta-block::after {
+    content: "Let's talk.";
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 180px;
+    color: rgba(250, 247, 240, 0.04);
+    line-height: 0.85;
+    font-weight: 200;
+    letter-spacing: -0.04em;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+    pointer-events: none;
+  }
+  .cta-block .container { display: grid; grid-template-columns: 180px 1fr; gap: 48px; align-items: start; position: relative; z-index: 1; }
+  .cta-block .section-num {
+    color: var(--warm-soft);
+    border-top: 1px solid var(--warm);
+    padding-top: 14px;
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px;
+    letter-spacing: 0.22em;
+  }
+  .cta-block h2 {
+    color: var(--paper);
+    margin-bottom: 36px;
+    max-width: 16ch;
+    font-weight: 300;
+    font-variation-settings: 'opsz' 144, 'SOFT' 30;
+  }
+  .cta-block h2 em {
+    font-style: italic;
+    color: var(--warm-soft);
+    font-weight: 300;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+  }
+  .cta-block p { color: #C4C2BC; font-size: 18px; max-width: 58ch; margin-bottom: 44px; line-height: 1.6; }
+  .cta-links { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 60px; }
+  .cta-links a {
+    color: var(--paper);
+    border: 1px solid #555;
+    padding: 14px 24px;
+    border-radius: 100px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all .2s var(--ease);
+  }
+  .cta-links a:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+  .cta-links a.primary { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+  .cta-links a.primary:hover { background: transparent; color: var(--paper); }
+  .footer-meta {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    padding-top: 40px;
+    border-top: 1px solid #2A2A2A;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: #888;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+  .footer-meta strong { color: var(--paper); font-weight: 500; display: block; margin-bottom: 6px; }
+
+  /* =================== COLOPHON (final credit) =================== */
+  .colophon {
+    background: var(--paper);
+    padding: 56px 0 72px;
+    text-align: center;
+    border-top: 1px solid var(--rule);
+  }
+  .colophon .credit {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-size: 15px;
+    color: var(--muted);
+    letter-spacing: 0.005em;
+    max-width: 50ch;
+    margin: 0 auto 14px;
+    line-height: 1.6;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+  }
+  .colophon .credit em {
+    font-style: normal;
+    color: var(--ink);
+    font-weight: 500;
+    border-bottom: 1px dotted var(--rule-strong);
+  }
+  .colophon .stamp {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--muted-soft);
+    padding-top: 16px;
+    border-top: 1px solid var(--rule);
+    margin-top: 10px;
+  }
+  .colophon .stamp::before,
+  .colophon .stamp::after {
+    content: "✦";
+    color: var(--warm);
+    font-size: 9px;
+  }
+
+  /* =================== RESPONSIVE =================== */
+  @media (max-width: 900px) {
+    body { font-size: 16px; }
+    nav.top ul li:not(:last-child) { display: none; }
+    section.hero { padding: 72px 0 56px; }
+    section.hero .hero-meta { grid-template-columns: repeat(2, 1fr); gap: 28px; }
+    section.block { padding: 72px 0; }
+    section.glance { padding: 64px 0; }
+    .glance-grid { grid-template-columns: repeat(2, 1fr); }
+    .section-head { grid-template-columns: 1fr; gap: 16px; margin-bottom: 48px; }
+    .profile-body { grid-template-columns: 1fr; gap: 28px; }
+    .services { grid-template-columns: 1fr; }
+    .service, .service:nth-child(2n) { padding: 32px 0; border-right: none; border-bottom: 1px solid var(--rule); }
+    .service:last-child { border-bottom: none; }
+    .case, .role { grid-template-columns: 1fr; gap: 24px; padding: 40px 0; }
+    .case .case-meta { display: grid; grid-template-columns: auto 1fr; gap: 24px; align-items: center; padding-bottom: 20px; border-bottom: 1px solid var(--rule); }
+    .case .case-meta .num { margin-bottom: 0; }
+    .case .case-meta .m-row { margin-bottom: 8px; }
+    .stack { grid-template-columns: repeat(2, 1fr); }
+    .clients-grid { grid-template-columns: 1fr; }
+    .client-row:nth-child(odd), .client-row:nth-child(even) { padding: 20px 0; border-right: none; padding-left: 0; padding-right: 0; }
+    .edu { grid-template-columns: 1fr; gap: 16px; }
+    .cta-block { padding: 72px 0; }
+    .cta-block .container { grid-template-columns: 1fr; gap: 16px; }
+    .footer-meta { grid-template-columns: 1fr; }
+    .samples-grid { grid-template-columns: repeat(2, 1fr); gap: 24px; }
+    .sample-bubble .ring { width: 150px; height: 150px; }
+  }
+  @media (max-width: 520px) {
+    .container { padding: 0 20px; }
+    nav.top .row { padding: 14px 20px; }
+    section.hero .stat .num { font-size: 32px; }
+    .stack { grid-template-columns: 1fr; }
+  }
+
+  /* =================== EDITORIAL ARTISTRY (screen) =================== */
+  /* A small collection of hand-crafted flourishes that lift the piece from
+     "resume" to "editorial portfolio". Everything here is carefully scoped so
+     nothing interferes with the existing grid, and so the print stylesheet can
+     opt into or out of each element. */
+
+  /* Hand-drawn sketchy underline behind hero emphasis */
+  .sketch-under {
+    position: relative;
+    display: inline-block;
+    white-space: nowrap;
+  }
+  .sketch-under::after {
+    content: "";
+    position: absolute;
+    left: -2%;
+    right: -2%;
+    bottom: -0.08em;
+    height: 0.22em;
+    background:
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 500 18' preserveAspectRatio='none'><path d='M4,13 C80,6 160,14 240,9 C320,4 400,13 496,7' stroke='%23FF8A3D' stroke-width='3' fill='none' stroke-linecap='round'/></svg>") center/100% 100% no-repeat;
+    pointer-events: none;
+    z-index: -1;
+    opacity: 0.85;
+  }
+
+  /* Little decorative asterism and leaf ornaments — perfect between paragraphs */
+  .asterism {
+    display: block;
+    text-align: center;
+    margin: 36px 0;
+    font-family: 'Fraunces', serif;
+    color: var(--warm);
+    font-size: 22px;
+    letter-spacing: 0.55em;
+    line-height: 1;
+    font-weight: 300;
+    opacity: 0.85;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+  }
+
+  /* Ornamental flourish divider (SVG between sections) */
+  .flourish {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    padding: 72px 0;
+    background: var(--paper);
+    position: relative;
+  }
+  .flourish .line {
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--rule-strong), transparent);
+    width: clamp(90px, 22vw, 240px);
+  }
+  .flourish .ornament-svg {
+    width: 120px;
+    height: 22px;
+    opacity: 0.85;
+  }
+  .flourish .ornament-svg path { stroke: var(--warm); fill: none; stroke-width: 1.2; stroke-linecap: round; }
+  .flourish .ornament-svg circle { fill: var(--warm); }
+
+  /* Circular signature seal stamp — a proper ornamental mark */
+  .seal {
+    position: relative;
+    width: 132px;
+    height: 132px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .seal .ring-text {
+    position: absolute;
+    inset: 0;
+    animation: seal-spin 28s linear infinite;
+    transform-origin: center;
+  }
+  @keyframes seal-spin {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+  }
+  .seal .ring-text svg { width: 100%; height: 100%; display: block; }
+  .seal .ring-text text {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.22em;
+    fill: var(--warm);
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  .seal .center-mark {
+    position: relative;
+    z-index: 1;
+    width: 60px;
+    height: 60px;
+    border: 1px solid var(--warm);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Fraunces', serif;
+    font-size: 26px;
+    font-style: italic;
+    font-weight: 300;
+    color: var(--warm);
+    letter-spacing: -0.04em;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100, 'WONK' 1;
+  }
+  .seal .center-mark::before,
+  .seal .center-mark::after {
+    content: "";
+    position: absolute;
+    width: 4px;
+    height: 4px;
+    background: var(--warm);
+    border-radius: 50%;
+  }
+  .seal .center-mark::before { top: -6px; left: 50%; transform: translateX(-50%); }
+  .seal .center-mark::after  { bottom: -6px; left: 50%; transform: translateX(-50%); }
+
+  /* Editorial monogram — big, elegant SVG JL for the hero */
+  .monogram {
+    position: absolute;
+    right: 48px;
+    top: 120px;
+    width: 180px;
+    height: 180px;
+    pointer-events: none;
+    opacity: 0.95;
+    z-index: 2;
+  }
+  .monogram svg { width: 100%; height: 100%; display: block; }
+  @media (max-width: 1100px) {
+    .monogram { display: none; }
+  }
+
+  /* Hand-drawn circle around a word (decorative highlight) */
+  .circle-mark {
+    position: relative;
+    display: inline-block;
+    padding: 0 0.15em;
+  }
+  .circle-mark::after {
+    content: "";
+    position: absolute;
+    inset: -0.15em -0.25em;
+    background:
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 80' preserveAspectRatio='none'><path d='M10,40 Q18,12 100,10 Q186,8 193,42 Q188,72 102,72 Q12,72 10,40 Q12,12 80,10' stroke='%23FF3EA5' stroke-width='1.6' fill='none' stroke-linecap='round' opacity='0.7'/></svg>") center/100% 100% no-repeat;
+    pointer-events: none;
+    z-index: -1;
+  }
+
+  /* ---- EDITORIAL COVER PAGE (PDF + print flex screen) ---- */
+  section.cover {
+    display: none;
+  }
+  @media print {
+    section.cover {
+      display: block !important;
+      page-break-after: always;
+      break-after: page;
+      padding: 0 !important;
+      position: relative;
+      background: #FAF7F0;
+    }
+  }
+  section.cover .cover-inner {
+    position: relative;
+    padding: 28pt 32pt 22pt;
+    border: 1.25pt solid #1A1A18;
+    min-height: 8.95in;
+    display: flex;
+    flex-direction: column;
+  }
+  section.cover .cover-center {
+    flex: 1;
+  }
+  section.cover .cover-corner {
+    position: absolute;
+    width: 42pt;
+    height: 42pt;
+    border: 1pt solid #A87850;
+  }
+  section.cover .cover-corner.tl { top: -1pt; left: -1pt; border-right: 0; border-bottom: 0; }
+  section.cover .cover-corner.tr { top: -1pt; right: -1pt; border-left: 0; border-bottom: 0; }
+  section.cover .cover-corner.bl { bottom: -1pt; left: -1pt; border-right: 0; border-top: 0; }
+  section.cover .cover-corner.br { bottom: -1pt; right: -1pt; border-left: 0; border-top: 0; }
+  section.cover .cover-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 8pt;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: #6E6B65;
+  }
+  section.cover .cover-top .vol::before {
+    content: "";
+    display: inline-block;
+    width: 28pt;
+    height: 1pt;
+    background: #A87850;
+    margin-right: 10pt;
+    vertical-align: middle;
+  }
+  section.cover .cover-center {
+    text-align: center;
+    padding: 14pt 10pt 0;
+  }
+  section.cover .cover-kicker {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 8.5pt;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: #A87850;
+    margin-bottom: 12pt;
+  }
+  section.cover .cover-title {
+    font-family: 'Fraunces', serif;
+    font-weight: 300;
+    font-size: 52pt;
+    line-height: 0.95;
+    letter-spacing: -0.035em;
+    color: #1A1A18;
+    margin-bottom: 8pt;
+    font-variation-settings: 'opsz' 144, 'SOFT' 30;
+  }
+  section.cover .cover-title em {
+    font-style: italic;
+    font-weight: 300;
+    color: #23314D;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+  }
+  section.cover .cover-rule {
+    width: 42pt;
+    height: 1.5pt;
+    background: #A87850;
+    margin: 10pt auto;
+  }
+  section.cover .cover-sub {
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 13pt;
+    color: #3A3835;
+    line-height: 1.45;
+    max-width: 5.4in;
+    margin: 0 auto;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+  }
+  section.cover .cover-mono {
+    font-family: 'Fraunces', serif;
+    font-weight: 300;
+    font-size: 150pt;
+    line-height: 1;
+    letter-spacing: -0.08em;
+    color: #23314D;
+    margin: 14pt 0 18pt;
+    padding-bottom: 14pt;
+    opacity: 0.94;
+    font-variation-settings: 'opsz' 144, 'SOFT' 40, 'WONK' 1;
+  }
+  section.cover .cover-mono em {
+    font-style: italic;
+    color: #A87850;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100, 'WONK' 1;
+  }
+  section.cover .cover-tagrow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10pt;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 7.5pt;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: #6E6B65;
+    margin-top: 4pt;
+  }
+  section.cover .cover-tagrow .dot {
+    width: 3pt;
+    height: 3pt;
+    background: #A87850;
+    border-radius: 50%;
+  }
+  section.cover .cover-bottom {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 24pt;
+    padding-top: 14pt;
+    border-top: 0.75pt solid #E0DBD0;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 7.5pt;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #6E6B65;
+    line-height: 1.55;
+  }
+  section.cover .cover-bottom .bt-left { text-align: left; }
+  section.cover .cover-bottom .bt-right { text-align: right; }
+  section.cover .cover-bottom .bt-center { white-space: nowrap; }
+  section.cover .cover-bottom strong {
+    display: block;
+    color: #1A1A18;
+    font-weight: 600;
+    font-size: 7.5pt;
+    letter-spacing: 0.22em;
+    margin-bottom: 3pt;
+  }
+  section.cover .cover-seal {
+    width: 70pt;
+    height: 70pt;
+    position: relative;
+    margin: 12pt auto 6pt;
+  }
+  section.cover .cover-seal svg { width: 100%; height: 100%; }
+  section.cover .cover-seal .seal-center {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 14pt;
+    color: #A87850;
+    letter-spacing: -0.04em;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100, 'WONK' 1;
+  }
+
+  /* Editorial case-study chapter label — Roman numeral */
+  .case-chapter {
+    display: inline-block;
+    font-family: 'Fraunces', serif;
+    font-style: italic;
+    font-weight: 300;
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    color: var(--warm);
+    margin-bottom: 10px;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+  }
+  .case-chapter::before {
+    content: "";
+    display: inline-block;
+    width: 18px;
+    height: 1px;
+    background: var(--warm);
+    vertical-align: middle;
+    margin-right: 10px;
+  }
+
+  /* Editorial pull-quote block for interstitials between sections */
+  .pull-interstitial {
+    background: var(--paper);
+    padding: 110px 0;
+    text-align: center;
+    border-bottom: 1px solid var(--rule);
+    position: relative;
+  }
+  .pull-interstitial::before {
+    content: "\201C";
+    display: block;
+    font-family: 'Fraunces', serif;
+    font-size: 140px;
+    color: var(--warm);
+    line-height: 0.3;
+    margin-bottom: 24px;
+    font-weight: 300;
+    font-style: italic;
+    opacity: 0.85;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100;
+  }
+  .pull-interstitial blockquote {
+    font-family: 'Fraunces', serif;
+    font-weight: 300;
+    font-style: italic;
+    font-size: clamp(28px, 3.8vw, 48px);
+    line-height: 1.25;
+    color: var(--ink);
+    letter-spacing: -0.02em;
+    max-width: 20ch;
+    margin: 0 auto 28px;
+    font-variation-settings: 'opsz' 144, 'SOFT' 100, 'WONK' 1;
+  }
+  .pull-interstitial blockquote em {
+    color: var(--accent);
+    font-style: italic;
+  }
+  .pull-interstitial cite {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--muted);
+    font-style: normal;
+    padding-top: 18px;
+    border-top: 1px solid var(--rule);
+  }
+
+  /* =================== PRINT (PDF) =================== */
+  @media print {
+    @page {
+      size: Letter;
+      margin: 1.15in 0.65in 0.8in;
+      @top-left {
+        content: "Jenny Lansangan";
+        font-family: 'Fraunces', Georgia, serif;
+        font-size: 8.5pt;
+        font-weight: 500;
+        color: #1A1A18;
+        letter-spacing: -0.005em;
+        padding-bottom: 0;
+        border-bottom: none;
+        white-space: nowrap;
+      }
+      @top-center {
+        content: "Résumé · Portfolio · 2026";
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 8pt;
+        letter-spacing: 0.18em;
+        color: #6E6B65;
+        text-transform: uppercase;
+        padding-bottom: 0;
+        border-bottom: none;
+      }
+      @top-right {
+        content: "page " counter(page) " / " counter(pages);
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 8pt;
+        letter-spacing: 0.14em;
+        color: #6E6B65;
+        padding-bottom: 0;
+        border-bottom: none;
+      }
+      @bottom-center {
+        content: "jhng000@gmail.com  ·  linkedin.com/in/jenny-online-business-manager-project-manager";
+        font-family: 'JetBrains Mono', monospace;
+        font-size: 7.5pt;
+        letter-spacing: 0.10em;
+        color: #9A9A95;
+        padding-top: 6pt;
+      }
+    }
+    /* Suppress the running headers on the cover page */
+    @page :first {
+      margin: 0.65in 0.65in 0.55in;
+      @top-left { content: ""; border-bottom: none; }
+      @top-center { content: ""; border-bottom: none; }
+      @top-right { content: ""; border-bottom: none; }
+      @bottom-center { content: ""; }
+    }
+    body { font-size: 10pt; line-height: 1.45; color: #111; background: #fff; }
+    nav.top, .no-print, .marquee, .ornament, section.hero .status-card, section.hero .cursor-glow, .monogram, .pull-interstitial, .flourish { display: none !important; }
+    .sketch-under::after { display: none !important; }
+    .circle-mark::after { display: none !important; }
+    /* Case study Roman chapter in print */
+    .case-chapter {
+      font-size: 8pt !important;
+      margin-bottom: 4pt !important;
+      color: #A87850 !important;
+    }
+    .case-chapter::before {
+      width: 10pt !important;
+      margin-right: 6pt !important;
+    }
+    /* Hide screen-only seal in print (cover has its own version) */
+    .sign-row .seal { display: none !important; }
+    section.hero::after, section.glance::before, section.glance::after, .cta-block::before, .cta-block::after, .case::before, section.samples::before, section.samples::after { display: none !important; }
+    /* CTA: show in PDF but flip to light/airy print style (no dark background) */
+    .cta-block { background: #FFF !important; color: #1A1A18 !important; padding: 22pt 0 !important; page-break-inside: avoid; page-break-before: auto; border-top: 0.5pt solid #E4E2DB; }
+    .cta-block .container { display: grid !important; grid-template-columns: 100px 1fr !important; gap: 20pt !important; padding: 0 !important; max-width: none !important; }
+    .cta-block .section-num { font-size: 8pt !important; padding-top: 6pt !important; color: #6E6B65 !important; border-top-color: #111 !important; background: none !important; }
+    .cta-block .section-num::before { color: #A87850 !important; }
+    .cta-block h2 { color: #1A1A18 !important; font-size: 18pt !important; margin-bottom: 8pt !important; }
+    .cta-block h2 em { color: #23314D !important; }
+    .cta-block p { color: #3A3835 !important; font-size: 10pt !important; margin-bottom: 14pt !important; max-width: none !important; }
+    .cta-block .cta-links { display: none !important; }
+    .cta-block .footer-meta { color: #3A3835 !important; border-top: 0.5pt solid #E4E2DB !important; padding-top: 10pt !important; margin-top: 14pt !important; gap: 18pt !important; font-size: 8pt !important; }
+    .cta-block .footer-meta strong { color: #6E6B65 !important; font-size: 7pt !important; }
+    .cta-block .sign-block { padding-top: 0 !important; }
+    .cta-block .sign-block .sign-lead, .cta-block .sign-block .sign-title { color: #6E6B65 !important; }
+    section.samples { background: #fff !important; color: #111 !important; padding: 22pt 0 !important; border-bottom: 0.5pt solid #E4E2DB; page-break-inside: avoid; }
+    section.samples .section-head .section-num { color: #6E6B65 !important; border-top-color: #111 !important; }
+    section.samples .section-head .section-num::before { color: #A87850 !important; }
+    section.samples .section-title { color: #1A1A18 !important; }
+    section.samples .section-title em { color: #23314D !important; }
+    section.samples .section-intro { color: #3A3835 !important; }
+    .samples-flat { display: block !important; margin-top: 10pt; }
+    section.block.alt, section.block.alt-deep { background: #fff !important; }
+    .pull-quote { font-size: 11pt !important; padding: 8pt 0 8pt 14pt !important; margin: 10pt 0 !important; border-left-width: 2px !important; max-width: none !important; }
+    .signature { font-size: 24pt !important; }
+    .sign-block .sign-lead, .sign-block .sign-title { font-size: 7pt !important; }
+    .signature::after { display: none !important; }
+    section.hero { padding: 0 0 18pt !important; border-bottom: 0.5pt solid #C9C6BC; background: #fff !important; }
+    section.hero h1 { font-size: 30pt !important; margin-bottom: 10pt; max-width: none; }
+    section.hero .lede { font-size: 11pt; max-width: none; margin-bottom: 14pt; }
+    section.hero .quick-links { display: none; }
+    section.hero .hero-accent { width: 40pt !important; height: 3pt !important; margin: 6pt 0 10pt !important; }
+    section.hero .hero-meta { grid-template-columns: repeat(4, 1fr); padding-top: 10pt; gap: 12pt; border-top: 0.5pt solid #C9C6BC; }
+    section.hero .stat { padding-right: 0 !important; }
+    section.hero .stat .num { font-size: 22pt; margin-bottom: 4pt; color: #23314D !important; }
+    section.hero .stat .num sup { font-size: 9pt !important; color: #A87850 !important; }
+    section.hero .stat .txt { font-size: 8pt; max-width: none; }
+    section.glance { padding: 20pt 0 !important; background: #fff !important; color: #111 !important; }
+    .glance-grid { border: 0.5pt solid #C9C6BC; background: #fff !important; }
+    .glance-cell { padding: 14pt; background: #fff !important; }
+    .glance-cell h4 { font-size: 12pt; margin-bottom: 6pt; color: #111 !important; }
+    .glance-cell p { font-size: 9pt; color: #444 !important; }
+    .glance-cell .num-mono { font-size: 8pt; margin-bottom: 6pt; color: #A87850 !important; }
+    section.block { padding: 22pt 0 !important; border-bottom: 0.5pt solid #E4E2DB; page-break-inside: auto; }
+    .section-head { grid-template-columns: 100px 1fr; gap: 20pt; margin-bottom: 18pt; }
+    .section-head .section-num { font-size: 8pt; padding-top: 6pt; }
+    .section-head h2 { font-size: 18pt; }
+    .section-head .section-intro { font-size: 10pt; margin-top: 8pt; max-width: none; }
+    .profile-body { gap: 24pt; }
+    .profile-body p { font-size: 10pt; line-height: 1.5; margin-bottom: 7pt; }
+    .services { border-top: 0.5pt solid #C9C6BC; }
+    .service { padding: 14pt 14pt 14pt 0 !important; border-bottom: 0.5pt solid #E4E2DB; border-right: 0.5pt solid #E4E2DB; page-break-inside: avoid; }
+    .service:nth-child(2n) { padding-left: 14pt !important; padding-right: 0 !important; }
+    .service h3 { font-size: 13pt; margin-bottom: 6pt; }
+    .service > p { font-size: 9pt; margin-bottom: 6pt; }
+    .service ul li { font-size: 9pt; padding: 1pt 0; }
+    .case { padding: 16pt 0 !important; grid-template-columns: 130px 1fr; gap: 20pt; page-break-inside: avoid; border-bottom: 0.5pt solid #E4E2DB; }
+    .case .case-meta .num { font-size: 30pt; margin-bottom: 10pt; }
+    .case .case-meta .m-row { margin-bottom: 7pt; }
+    .case .case-meta .m-row .m-key { font-size: 7pt; margin-bottom: 2pt; }
+    .case .case-meta .m-row .m-val { font-size: 9pt; }
+    .case h3 { font-size: 14pt; margin-bottom: 5pt; }
+    .case .client { font-size: 10pt; margin-bottom: 12pt; }
+    .case .case-body > div + div { margin-top: 9pt; }
+    .case .case-body h4 { font-size: 8pt; margin-bottom: 4pt; }
+    .case .case-body p { font-size: 9.5pt; line-height: 1.45; }
+    .case .case-body ul li { font-size: 9pt; margin-bottom: 3pt; padding-left: 14pt; }
+    .case .outcome { margin-top: 10pt; padding: 10pt 14pt; background: #F2F3F7 !important; border-left: 2px solid #1B2951; }
+    .case .outcome p { font-size: 9.5pt; }
+    .case .case-actions { margin-top: 10pt; gap: 8pt; }
+    .case .case-actions a { font-size: 8pt; padding: 4pt 10pt; border: 0.5pt solid #C9C6BC; border-radius: 10pt; color: #1B2951; }
+    .timeline { gap: 0; }
+    .role { padding: 12pt 0 !important; grid-template-columns: 110px 1fr; gap: 20pt; page-break-inside: avoid; }
+    .role .role-date { font-size: 8pt; padding-top: 2pt; }
+    .role .role-title { font-size: 13pt; margin-bottom: 2pt; }
+    .role .role-client { font-size: 8pt; margin-bottom: 6pt; }
+    .role ul li { font-size: 9.5pt; padding-left: 14pt; margin-bottom: 3pt; }
+    .stack { border: 0.5pt solid #C9C6BC; }
+    .stack-col { padding: 12pt; background: #fff !important; }
+    .stack-col h4 { font-size: 9pt; margin-bottom: 8pt; }
+    .stack-col ul li { font-size: 9pt; padding: 3pt 0; }
+    .clients-grid { border-top: 0.5pt solid #C9C6BC; }
+    .client-row { padding: 10pt 0 !important; }
+    .client-row:nth-child(odd) { padding-right: 20pt !important; border-right: 0.5pt solid #E4E2DB; }
+    .client-row:nth-child(even) { padding-left: 20pt !important; }
+    .client-row .c-name { font-size: 12pt; }
+    .client-row .c-meta { font-size: 8pt; }
+    .client-row .c-descr { font-size: 9pt; margin-top: 4pt; }
+    .client-row .c-descr a { font-size: 9pt; }
+    .edu { padding-top: 16pt; margin-top: 16pt; grid-template-columns: 100px 1fr; gap: 20pt; border-top: 0.5pt solid #E4E2DB; page-break-inside: avoid; }
+    .edu .edu-label { font-size: 8pt; padding-top: 2pt; }
+    .edu .edu-title { font-size: 13pt; margin-bottom: 2pt; }
+    .edu .edu-school { font-size: 9.5pt; }
+    .edu .edu-dates { font-size: 8pt; }
+    .quote-block { padding: 16pt 0; page-break-inside: avoid; break-inside: avoid; }
+    .quote-block .q-mark { font-size: 40pt; margin-bottom: 14pt; }
+    .quote-block blockquote { font-size: 14pt !important; margin-bottom: 12pt; }
+    .quote-block cite { font-size: 8pt; }
+    a { color: #1B2951 !important; border-bottom: none; }
+    a[href^="http"]::after { content: "" !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===================== EDITORIAL COVER PAGE (PDF only) ===================== -->
+<section class="cover" aria-hidden="true">
+  <div class="cover-inner">
+    <span class="cover-corner tl"></span>
+    <span class="cover-corner tr"></span>
+    <span class="cover-corner bl"></span>
+    <span class="cover-corner br"></span>
+
+    <div class="cover-top">
+      <span class="vol">Vol. I · MMXXVI</span>
+      <span>Private Edition · For the attention of the hiring team</span>
+    </div>
+
+    <div class="cover-center">
+      <div class="cover-kicker">The Selected Works of —</div>
+      <h1 class="cover-title">Jenny <em>Lansangan</em></h1>
+      <div class="cover-rule"></div>
+      <div class="cover-sub">Sixteen years running digital projects, and building the quiet back-end systems that let founders stop being the bottleneck in their own business.</div>
+
+      <div class="cover-mono">J<em>L</em></div>
+
+      <div class="cover-tagrow">
+        <span>Tech PM</span>
+        <span class="dot"></span>
+        <span>Marketing Ops</span>
+        <span class="dot"></span>
+        <span>Automation</span>
+        <span class="dot"></span>
+        <span>Launches</span>
+      </div>
+
+      <div class="cover-seal">
+        <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <path id="cover-seal-arc-top" d="M 50,50 m -40,0 a 40,40 0 1,1 80,0" fill="none"/>
+            <path id="cover-seal-arc-bot" d="M 50,50 m -40,0 a 40,40 0 1,0 80,0" fill="none"/>
+          </defs>
+          <circle cx="50" cy="50" r="46" fill="none" stroke="#A87850" stroke-width="0.6"/>
+          <circle cx="50" cy="50" r="40" fill="none" stroke="#A87850" stroke-width="0.4"/>
+          <text font-family="'JetBrains Mono', monospace" font-size="6.6" letter-spacing="2.2" fill="#A87850" text-transform="uppercase">
+            <textPath href="#cover-seal-arc-top" startOffset="50%" text-anchor="middle">EST · MMX · JENNY · LANSANGAN</textPath>
+          </text>
+          <text font-family="'JetBrains Mono', monospace" font-size="6.6" letter-spacing="2.2" fill="#A87850" text-transform="uppercase">
+            <textPath href="#cover-seal-arc-bot" startOffset="50%" text-anchor="middle">· TECH PM · MARKETING OPS · AUTOMATION ·</textPath>
+          </text>
+          <circle cx="50" cy="28" r="1.2" fill="#A87850"/>
+          <circle cx="50" cy="72" r="1.2" fill="#A87850"/>
+        </svg>
+        <div class="seal-center">J<em>L</em></div>
+      </div>
+    </div>
+
+    <div class="cover-bottom">
+      <div class="bt-left">
+        <strong>The Author</strong>
+        Jenny Lansangan · Naga City, PH<br/>jhng000@gmail.com
+      </div>
+      <div class="bt-center">
+        <span style="font-family: 'Fraunces', serif; font-style: italic; font-size: 14pt; color: #23314D; letter-spacing: -0.02em;">— ready when you are</span>
+      </div>
+      <div class="bt-right">
+        <strong>The Work Inside</strong>
+        Résumé · Six case studies<br/>Sample archive · References
+      </div>
+    </div>
+  </div>
+</section>
+
+<nav class="top">
+  <div class="row">
+    <a href="#top" class="brand">Jenny Lansangan</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#samples">Samples</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#clients">Clients</a></li>
+      <li><span class="avail-pill"><span class="dot"></span>Available</span></li>
+      <li><a href="Jenny-Lansangan-Combined.pdf" class="cta">Download PDF</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="hero" id="top">
+  <div class="cursor-glow"></div>
+  <div class="monogram no-print" aria-hidden="true">
+    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="100" cy="100" r="96" fill="none" stroke="#A87850" stroke-width="0.6" opacity="0.65"/>
+      <circle cx="100" cy="100" r="84" fill="none" stroke="#A87850" stroke-width="0.4" opacity="0.4" stroke-dasharray="2 4"/>
+      <text x="100" y="128" text-anchor="middle" font-family="Fraunces, serif" font-size="100" font-style="italic" font-weight="300" fill="#23314D" letter-spacing="-6" opacity="0.9">J<tspan fill="#A87850">L</tspan></text>
+      <path d="M 60 150 Q 100 162 140 150" stroke="#A87850" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.7"/>
+      <circle cx="60" cy="150" r="1.5" fill="#A87850"/>
+      <circle cx="140" cy="150" r="1.5" fill="#A87850"/>
+    </svg>
+  </div>
+  <div class="status-card">
+    <div class="row-1"><span class="dot"></span><span>Available this quarter</span></div>
+    <h5>Taking on 2 new retainer slots</h5>
+    <p>15–30 hrs/week · US · UK · EU overlap</p>
+  </div>
+  <div class="container">
+    <div class="eyebrow">
+      <span class="label">Résumé · Portfolio · 2026</span>
+    </div>
+    <h1>I build the systems that let founders <em><span class="sketch-under">stop being the bottleneck</span></em> in their own business.</h1>
+    <p class="lede">Tech Project Manager and automation specialist. Sixteen years running digital projects and building the back-end that keeps them alive — for clients across the US, UK, Denmark, Canada, and the Philippines.</p>
+
+    <div class="quick-links no-print">
+      <a href="#work" class="primary">View selected work</a>
+      <a href="#samples">Sample works →</a>
+      <a href="mailto:jhng000@gmail.com">Email me →</a>
+      <a href="https://www.linkedin.com/in/jenny-online-business-manager-project-manager/" target="_blank" rel="noopener">LinkedIn →</a>
+      <a href="Jenny-Lansangan-Combined.pdf">Download PDF →</a>
+    </div>
+
+    <div class="hero-accent"></div>
+    <div class="hero-meta">
+      <div class="stat">
+        <span class="num">16<sup>yrs</sup></span>
+        <span class="txt">Running digital projects for global clients</span>
+      </div>
+      <div class="stat">
+        <span class="num">11<sup>yrs</sup></span>
+        <span class="txt">Longest active client partnership</span>
+      </div>
+      <div class="stat">
+        <span class="num">30<sup>+</sup></span>
+        <span class="txt">WordPress &amp; Shopify sites shipped</span>
+      </div>
+      <div class="stat">
+        <span class="num">20<sup>+</sup></span>
+        <span class="txt">Author book launches coordinated</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="marquee no-print" aria-hidden="true">
+  <div class="marquee-eyebrow"><span class="label">Trusted by 11-year partners to 3-year retainers</span></div>
+  <div class="marquee-inner">
+    <span class="marquee-item">Andy Ritchie <em>· 11 yrs</em></span><span class="marquee-dot"></span>
+    <span class="marquee-item">S.S.S. Company <em>· 12 yrs</em></span><span class="marquee-dot"></span>
+    <span class="marquee-item">Shelhamer Group <em>· 3 yrs</em></span><span class="marquee-dot"></span>
+    <span class="marquee-item">Oneeva Travel</span><span class="marquee-dot"></span>
+    <span class="marquee-item">Crucial Point</span><span class="marquee-dot"></span>
+    <span class="marquee-item">Bri Euton</span><span class="marquee-dot"></span>
+    <span class="marquee-item">Mathias Jensen</span><span class="marquee-dot"></span>
+    <span class="marquee-item">KRONOSCOS</span><span class="marquee-dot"></span>
+    <span class="marquee-item">Alli Upham</span><span class="marquee-dot"></span>
+    <span class="marquee-item">Netmeister</span><span class="marquee-dot"></span>
+    <span class="marquee-item">Black Card Books</span><span class="marquee-dot"></span>
+    <!-- duplicate for seamless loop -->
+    <span class="marquee-item">Andy Ritchie <em>· 11 yrs</em></span><span class="marquee-dot"></span>
+    <span class="marquee-item">S.S.S. Company <em>· 12 yrs</em></span><span class="marquee-dot"></span>
+    <span class="marquee-item">Shelhamer Group <em>· 3 yrs</em></span><span class="marquee-dot"></span>
+    <span class="marquee-item">Oneeva Travel</span><span class="marquee-dot"></span>
+    <span class="marquee-item">Crucial Point</span><span class="marquee-dot"></span>
+    <span class="marquee-item">Bri Euton</span><span class="marquee-dot"></span>
+    <span class="marquee-item">Mathias Jensen</span><span class="marquee-dot"></span>
+    <span class="marquee-item">KRONOSCOS</span><span class="marquee-dot"></span>
+    <span class="marquee-item">Alli Upham</span><span class="marquee-dot"></span>
+    <span class="marquee-item">Netmeister</span><span class="marquee-dot"></span>
+    <span class="marquee-item">Black Card Books</span><span class="marquee-dot"></span>
+  </div>
+</section>
+
+<section class="glance">
+  <div class="container">
+    <div class="glance-grid">
+      <div class="glance-cell">
+        <span class="num-mono">01 / STRATEGY</span>
+        <h4>I plan how systems should work before I build them.</h4>
+        <p>Launch playbooks, naming conventions, CRM architecture, SOPs. The part most builds skip — and then regret skipping.</p>
+      </div>
+      <div class="glance-cell">
+        <span class="num-mono">02 / BUILD</span>
+        <h4>I ship sites, funnels, and automations myself.</h4>
+        <p>WordPress, Shopify, GoHighLevel, Zapier, Make, n8n. Hands-on IC who doesn't need a dev team sitting between me and a working system.</p>
+      </div>
+      <div class="glance-cell">
+        <span class="num-mono">03 / OPERATE</span>
+        <h4>I run the launch or engagement through to result.</h4>
+        <p>Cross-functional PM across writers, ad ops, designers, devs. Weekly KPI reporting the founder can actually read.</p>
+      </div>
+      <div class="glance-cell">
+        <span class="num-mono">04 / HAND OFF</span>
+        <h4>I document so my work survives my departure.</h4>
+        <p>One-page SOPs, Loom walkthroughs, playbooks. Clients keep me on multi-year retainers instead of re-hiring every project.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="about">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-num">01 / About</span>
+      <div>
+        <h2 class="section-title">One person, <em>three disciplines</em> — so you don't hire three contractors who don't talk to each other.</h2>
+        <p class="section-intro">Most builds break at the seams between strategy, execution, and operations. I work across all three, which is why clients keep me on multi-year retainers instead of project-to-project.</p>
+      </div>
+    </div>
+
+    <div class="profile-body">
+      <div class="drop">
+        <p>I'm an operations-minded project manager and marketing technologist with <strong>16+ years</strong> running digital projects for US, UK, Denmark, Canada, and Philippines-based businesses in travel, real estate, SaaS, eCommerce, coaching, publishing, and professional services.</p>
+        <p>I work in the messy space between <em>strategy</em> and <em>execution</em> — funnels that convert, automations that replace twenty hours of manual work, websites that ship on time and on brand, and project plans that survive a client handoff without wincing.</p>
+      </div>
+      <div>
+        <p>I started on several accounts doing creative or admin support and was promoted into a client-facing PM lead on each one — which tells you how the systems I build hold up in practice. The person who runs the build from brief to launch, and keeps the creatives, devs, and ad team aligned in between.</p>
+        <p>Equally comfortable leading cross-functional teams and working solo as a technical individual contributor. Available <strong>15–30 hours/week</strong> this quarter, retainer or project, with 8+ hours of daily overlap across US Eastern, UK, and EU working hours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="services">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-num">02 / Services</span>
+      <div>
+        <h2 class="section-title">What I <em>actually</em> do, grouped by discipline.</h2>
+        <p class="section-intro">Not a menu of every tool I've touched — the four disciplines I run end-to-end for clients on retainer.</p>
+      </div>
+    </div>
+
+    <div class="services">
+      <div class="service">
+        <span class="label label-ink">Discipline 01</span>
+        <h3 class="serif">Automation &amp; systems</h3>
+        <p>Workflows that replace manual handoffs. CRM pipelines that actually fire. AI agents wired into the tools your team already uses.</p>
+        <ul>
+          <li>— GoHighLevel · snapshots · sub-accounts</li>
+          <li>— Zapier · Make · n8n</li>
+          <li>— Custom Claude &amp; GPT agents</li>
+          <li>— API integrations · Airtable · Stripe</li>
+          <li>— HubSpot · Salesforce · Zoho · Odoo</li>
+        </ul>
+      </div>
+      <div class="service">
+        <span class="label label-ink">Discipline 02</span>
+        <h3 class="serif">Project management</h3>
+        <p>The person who runs the build from brief to launch and keeps the creatives, devs, and ad team aligned in between.</p>
+        <ul>
+          <li>— ClickUp · Notion · Asana · Trello</li>
+          <li>— Launch playbooks · SOPs · Looms</li>
+          <li>— Cross-functional team coordination</li>
+          <li>— KPI reporting clients can actually read</li>
+        </ul>
+      </div>
+      <div class="service">
+        <span class="label label-ink">Discipline 03</span>
+        <h3 class="serif">Websites &amp; funnels</h3>
+        <p>Shipped sites and conversion funnels — not just static pages. Built for speed, SEO, and handoff to your next hire.</p>
+        <ul>
+          <li>— WordPress · Shopify · Squarespace · Wix</li>
+          <li>— GoHighLevel sites &amp; funnels</li>
+          <li>— LMS + membership platforms</li>
+          <li>— Landing pages · webinar funnels</li>
+          <li>— Mobile-first · accessible · SEO-ready</li>
+        </ul>
+      </div>
+      <div class="service">
+        <span class="label label-ink">Discipline 04</span>
+        <h3 class="serif">Marketing operations</h3>
+        <p>The unglamorous work that determines whether a launch converts — list hygiene, segment logic, attribution, post-launch reporting.</p>
+        <ul>
+          <li>— Mailchimp · Klaviyo · ActiveCampaign</li>
+          <li>— Meta Ads &amp; funnel coordination</li>
+          <li>— Email sequences &amp; nurture flows</li>
+          <li>— Google Analytics &amp; Looker reporting</li>
+          <li>— Content calendars + multi-platform scheduling</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="work">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-num">03 / Selected Work</span>
+      <div>
+        <h2 class="section-title"><em>Shipped work</em> — real clients, real URLs.</h2>
+        <p class="section-intro">Five cases showing the spread: premium travel brand, coaching platform, retention agency, content migration, multi-client CRM automation. Each follows the same shape — the problem, the approach, what I built, what changed.</p>
+      </div>
+    </div>
+
+    <div>
+
+      <article class="case" data-ghost="01">
+        <div class="case-meta">
+          <span class="num">01</span>
+          <div class="m-row"><span class="m-key">Client</span><span class="m-val">Oneeva Travel</span></div>
+          <div class="m-row"><span class="m-key">Live at</span><span class="m-val"><a href="https://www.oneevatravel.com" target="_blank" rel="noopener">oneevatravel.com&nbsp;↗</a></span></div>
+          <div class="m-row"><span class="m-key">Region</span><span class="m-val">Philippines</span></div>
+          <div class="m-row"><span class="m-key">Role</span><span class="m-val">Solo web + ops lead</span></div>
+          <div class="m-row" data-chips><span class="m-key">Stack</span><span class="m-val"><span class="chip">WordPress</span><span class="chip">Odoo ERP</span><span class="chip">Forms</span><span class="chip">Email ops</span></span></div>
+        </div>
+        <div>
+          <span class="case-chapter">Case No. I · A Web + Ops Build</span>
+          <h3 class="serif">Premium travel brand website &amp; booking operations</h3>
+          <p class="client">A "Worry-free Travel™" agency running private journeys and signature multi-day tours to Japan &amp; Europe.</p>
+          <p class="pull-quote">"The site can't just look premium — it has to operate premium, from the first click to post-return."</p>
+          <div class="case-body">
+            <div>
+              <h4>Problem</h4>
+              <p>Build a premium-brand presence for an agency whose promise is literally worry-free travel — which means the site can't just look the part. It needs the operational plumbing behind it: CRM, itinerary hand-off, 24/7 support routing, and post-trip follow-up that match the price point.</p>
+            </div>
+            <div>
+              <h4>Approach</h4>
+              <p>Treat the public site as the conversion surface, and the Odoo ERP subdomain as the operational spine. Wire them together so an inquiry on the site lands in the right pipeline with the right follow-up — by trip type, region, and party size.</p>
+            </div>
+            <div>
+              <h4>What I built</h4>
+              <ul>
+                <li>Public-facing site with trip-type taxonomy: private custom · signature group · couples · family</li>
+                <li>Inquiry-to-itinerary workflow with tagged follow-up sequences</li>
+                <li>Odoo-based CRM, quote, and booking lifecycle connected to the site forms</li>
+                <li>Escalation routing for 24/7 support and post-trip nurture</li>
+              </ul>
+            </div>
+            <div class="outcome">
+              <h4>Outcome</h4>
+              <p>A travel brand that looks like its price point and operates like its promise. Inbound inquiries land in the right pipeline with the right follow-up, and the team has visibility into every trip from first click to post-return.</p>
+            </div>
+            <div class="case-actions no-print">
+              <a class="primary" href="https://www.oneevatravel.com" target="_blank" rel="noopener">View live site →</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-ghost="02">
+        <div class="case-meta">
+          <span class="num">02</span>
+          <div class="m-row"><span class="m-key">Client</span><span class="m-val">Andy Ritchie</span></div>
+          <div class="m-row"><span class="m-key">Live at</span><span class="m-val"><a href="https://imandyritchie.com" target="_blank" rel="noopener">imandyritchie.com&nbsp;↗</a></span></div>
+          <div class="m-row"><span class="m-key">Region</span><span class="m-val">United States</span></div>
+          <div class="m-row"><span class="m-key">Role</span><span class="m-val">Solo web + funnel lead</span></div>
+          <div class="m-row" data-chips><span class="m-key">Stack</span><span class="m-val"><span class="chip">WordPress</span><span class="chip">LMS</span><span class="chip">Membership</span><span class="chip">Email</span></span></div>
+        </div>
+        <div>
+          <span class="case-chapter">Case No. II · Platform + Course</span>
+          <h3 class="serif">Coaching platform &amp; "Help Me Automate My Business!" course</h3>
+          <p class="client">An 11-year consulting practice rebuilt as a scalable coaching platform — course, community, and 1:1 coaching on one domain.</p>
+          <p class="pull-quote">"Build infrastructure that relaunches without a rebuild — so the founder stops starting from scratch."</p>
+          <div class="case-body">
+            <div>
+              <h4>Problem</h4>
+              <p>Move a long-running consulting practice into a platform that could house the flagship "Help Me Automate My Business!" course, the Freedom Chasers community, and 1:1 coaching — on a single brand, without rebuilding the funnel each launch cycle.</p>
+            </div>
+            <div>
+              <h4>Approach</h4>
+              <p>Architect the site around three revenue paths — course, community, coaching — so each has its own conversion flow but shares the top-of-funnel. Ship LMS + membership as part of the core stack so the business owner can launch and relaunch without a rebuild.</p>
+            </div>
+            <div>
+              <h4>What I built</h4>
+              <ul>
+                <li>Full WordPress redesign with course-sales architecture</li>
+                <li>LMS + membership plumbing for drip-released lessons</li>
+                <li>Payment + subscription integration across course and community</li>
+                <li>Onboarding email sequences branched by product (course vs. coaching vs. community)</li>
+                <li>Reusable landing and sales pages for launch cohorts</li>
+              </ul>
+            </div>
+            <div class="outcome">
+              <h4>Outcome</h4>
+              <p>The "Help Me Automate My Business!" course now runs on repeatable infrastructure. Community and 1:1 paths feed off the same top-of-funnel without stepping on each other. The business owner can relaunch without rebuilding the funnel each time — which is exactly the point.</p>
+            </div>
+            <div class="case-actions no-print">
+              <a class="primary" href="https://imandyritchie.com" target="_blank" rel="noopener">View live site →</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-ghost="03">
+        <div class="case-meta">
+          <span class="num">03</span>
+          <div class="m-row"><span class="m-key">Client</span><span class="m-val">Crucial Point Agency</span></div>
+          <div class="m-row"><span class="m-key">Live at</span><span class="m-val"><a href="https://crucialpointagency.com" target="_blank" rel="noopener">crucialpointagency.com&nbsp;↗</a></span></div>
+          <div class="m-row"><span class="m-key">Region</span><span class="m-val">United States · Salt Lake City</span></div>
+          <div class="m-row"><span class="m-key">Role</span><span class="m-val">PM + automation support</span></div>
+          <div class="m-row" data-chips><span class="m-key">Stack</span><span class="m-val"><span class="chip">Klaviyo</span><span class="chip">SMS</span><span class="chip">Loyalty</span><span class="chip">CMS</span><span class="chip">Ops</span></span></div>
+        </div>
+        <div>
+          <span class="case-chapter">Case No. III · Agency Site + Delivery</span>
+          <h3 class="serif">Retention-marketing agency site &amp; delivery operations</h3>
+          <p class="client">Email, SMS, loyalty &amp; retention for 7-, 8-, 9-, and 10-figure DTC and enterprise brands.</p>
+          <p class="pull-quote">"A specialty agency should operate at the standard of the brands it serves — delivery, reporting, and all."</p>
+          <div class="case-body">
+            <div>
+              <h4>Problem</h4>
+              <p>A specialty agency serving 7–10-figure DTC and enterprise brands on Klaviyo and retention programs needed its own marketing surface — plus the back-end delivery operations to run concurrent client engagements without the principal becoming the bottleneck on scoping, reporting, and hand-offs.</p>
+            </div>
+            <div>
+              <h4>Approach</h4>
+              <p>Ship the agency's own brand surface first, then stand up the internal delivery layer. Scoping templates, sprint cadence, client reporting — the unglamorous operations work that lets a specialty agency operate at 10-figure-client standard.</p>
+            </div>
+            <div>
+              <h4>What I built</h4>
+              <ul>
+                <li>Agency marketing site + content-ops layer</li>
+                <li>Internal PM workflows for scoping, sprint cadence, and client reporting</li>
+                <li>Support on client-facing deliverables: Klaviyo migrations, automation audits, loyalty stack coordination</li>
+              </ul>
+            </div>
+            <div class="outcome">
+              <h4>Outcome</h4>
+              <p>Tightened the agency's internal delivery cadence while supporting retention programs that moved email revenue share meaningfully for portfolio clients — a documented 13% → 35% shift on one home-furnishings engagement.</p>
+            </div>
+            <div class="case-actions no-print">
+              <a class="primary" href="https://crucialpointagency.com" target="_blank" rel="noopener">View live site →</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-ghost="04">
+        <div class="case-meta">
+          <span class="num">04</span>
+          <div class="m-row"><span class="m-key">Client</span><span class="m-val">S.S.S. Company</span></div>
+          <div class="m-row"><span class="m-key">Live at</span><span class="m-val"><a href="https://ssscompany.com" target="_blank" rel="noopener">ssscompany.com&nbsp;↗</a></span></div>
+          <div class="m-row"><span class="m-key">Region</span><span class="m-val">United States</span></div>
+          <div class="m-row"><span class="m-key">Engagement</span><span class="m-val">Long-term retainer · ongoing</span></div>
+          <div class="m-row"><span class="m-key">Role</span><span class="m-val">Solo marketing ops + technical lead</span></div>
+          <div class="m-row" data-chips><span class="m-key">Stack</span><span class="m-val"><span class="chip">WordPress</span><span class="chip">Airtable</span><span class="chip">Mailchimp</span><span class="chip">IG / FB</span><span class="chip">X · Pinterest</span><span class="chip">Joomla → Airtable</span></span></div>
+        </div>
+        <div>
+          <span class="case-chapter">Case No. IV · The Long Retainer</span>
+          <h3 class="serif">Full marketing + tech retainer for a multi-brand operator</h3>
+          <p class="client">One person running the marketing calendar, the content pipeline, the email program, and the back-end infrastructure.</p>
+          <p class="pull-quote">"I'm not the blog writer OR the project manager OR the person who cleans up the CMS. I'm all three, so nothing falls between the seams."</p>
+          <div class="case-body">
+            <div>
+              <h4>Problem</h4>
+              <p>Most small operators have a content person, a social person, a PM, and a developer — and the work falls between the seams. S.S.S. needed one operator who could plan the marketing calendar, write and ship the content, send the newsletter, manage the social channels, and also own the underlying platform (WordPress, Airtable, integrations) so none of it was brittle.</p>
+            </div>
+            <div>
+              <h4>Approach</h4>
+              <p>Treat the whole thing as one system: a monthly content plan that feeds blogs, social, and email from the same source of truth; templated workflows so new posts get produced, designed, and promoted without starting from scratch; and a structured Airtable archive so everything I write today stays reusable for campaigns I haven't planned yet.</p>
+            </div>
+            <div>
+              <h4>What I build &amp; run</h4>
+              <ul>
+                <li>Monthly marketing calendar across blog, social (IG / FB / X / Pinterest), and Mailchimp newsletters</li>
+                <li>Blog post production — research, outline, draft, publish on WordPress, tagged and indexed</li>
+                <li>Social content — platform-specific captions, Pinterest titles, carousel + static posts</li>
+                <li>Mailchimp newsletter campaigns — subject lines, preview text, branded HTML, blog teasers, shop CTAs</li>
+                <li>Full Joomla → Airtable content migration: field-mapped, idempotent, QA-scripted</li>
+                <li>Airtable as source-of-truth for the article archive, feeding the new front-end via API</li>
+              </ul>
+            </div>
+            <div class="outcome">
+              <h4>Outcome</h4>
+              <p>One retainer replaces four hires: content writer, social coordinator, email marketer, and platform engineer. The marketing calendar ships on schedule without the founder stitching vendors together, and the legacy catalog became a structured asset instead of a liability — weeks of copy-paste became a repeatable, auditable process.</p>
+            </div>
+            <div class="case-actions no-print">
+              <a class="primary" href="https://ssscompany.com" target="_blank" rel="noopener">View live site →</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-ghost="05">
+        <div class="case-meta">
+          <span class="num">05</span>
+          <div class="m-row"><span class="m-key">Client</span><span class="m-val">Multi-client</span></div>
+          <div class="m-row"><span class="m-key">Scope</span><span class="m-val">Bri Euton · Crucial Point · S.S.S. · Netmeister · Alli Upham</span></div>
+          <div class="m-row"><span class="m-key">Role</span><span class="m-val">Solo automation + PM</span></div>
+          <div class="m-row" data-chips><span class="m-key">Stack</span><span class="m-val"><span class="chip">GoHighLevel</span><span class="chip">Stripe</span><span class="chip">Bookings</span><span class="chip">Email / SMS</span></span></div>
+        </div>
+        <div>
+          <span class="case-chapter">Case No. V · Automation Pattern</span>
+          <h3 class="serif">GoHighLevel client-journey automations</h3>
+          <p class="client">End-to-end CRM builds across five accounts — coaching, retention, personal-brand.</p>
+          <p class="pull-quote">"20 hours/week of manual CRM work, replaced with a pattern that adapts to every business I run it on."</p>
+          <div class="case-body">
+            <div>
+              <h4>Problem</h4>
+              <p>Leads arriving from forms, calls, and lead magnets were being tagged, nurtured, and followed up inconsistently across these accounts. No visibility into where the funnel was leaking. Owners doing roughly 20 hours/week of manual CRM work between them.</p>
+            </div>
+            <div>
+              <h4>Approach</h4>
+              <p>A consistent GoHighLevel pattern adapted to each business: intake that tags by source and interest, branching sequences for engaged vs. dormant segments, integrations for post-purchase onboarding, and reporting the owner can open without me.</p>
+            </div>
+            <div>
+              <h4>What I built</h4>
+              <ul>
+                <li>Intake forms that tag leads by source and interest</li>
+                <li>Branching email + SMS sequences for engaged vs. dormant segments</li>
+                <li>Stripe and booking-tool integrations for post-purchase onboarding</li>
+                <li>Reporting dashboards each owner can open without me</li>
+              </ul>
+            </div>
+            <div class="outcome">
+              <h4>Outcome</h4>
+              <p>Replaced roughly 20 hours/week of manual CRM work across the client base. Guaranteed every lead a timely first touch. Gave each business a repeatable funnel that ran without daily operator intervention.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <article class="case" data-ghost="06">
+        <div class="case-meta">
+          <span class="num">06</span>
+          <div class="m-row"><span class="m-key">Client</span><span class="m-val">Shelhamer Group</span></div>
+          <div class="m-row"><span class="m-key">Live at</span><span class="m-val"><a href="https://shelhamergroup.com/" target="_blank" rel="noopener">shelhamergroup.com&nbsp;↗</a></span></div>
+          <div class="m-row"><span class="m-key">Region</span><span class="m-val">United States</span></div>
+          <div class="m-row"><span class="m-key">Engagement</span><span class="m-val">3+ years · ongoing</span></div>
+          <div class="m-row"><span class="m-key">Role</span><span class="m-val">Solo PM + site build + automation</span></div>
+          <div class="m-row" data-chips><span class="m-key">Stack</span><span class="m-val"><span class="chip">Web</span><span class="chip">CRM</span><span class="chip">Lead-intake automations</span><span class="chip">Internal ops</span></span></div>
+        </div>
+        <div>
+          <span class="case-chapter">Case No. VI · Three-Year Partnership</span>
+          <h3 class="serif">Full site build, automations &amp; PM for a three-year partnership</h3>
+          <p class="client">Three years as the single operator across web, systems, and delivery — one person accountable for the whole stack.</p>
+          <p class="pull-quote">"Build the site, build the systems that run behind it, and run the delivery — so the team doesn't have to coordinate three vendors to ship one thing."</p>
+          <div class="case-body">
+            <div>
+              <h4>Problem</h4>
+              <p>Shelhamer Group needed a web presence that actually represented the business, plus the back-end operations to keep it working after launch: lead intake tied to CRM, onboarding automations that don't drop prospects, and a PM cadence that kept concurrent initiatives moving without daily check-ins.</p>
+            </div>
+            <div>
+              <h4>Approach</h4>
+              <p>Own the full slice instead of splitting it across a designer, a developer, an automations person, and a PM. Build the site with the downstream systems in mind, so what goes in the contact form actually lands in the right place, triggers the right sequence, and shows up in a place the team can see it.</p>
+            </div>
+            <div>
+              <h4>What I built</h4>
+              <ul>
+                <li>Full site design, build, and launch of shelhamergroup.com — architecture, pages, content, and deployment</li>
+                <li>Lead-intake automations wired into the CRM — zero manual triage on new inquiries</li>
+                <li>Client onboarding sequences that hand off cleanly between automation and human touchpoints</li>
+                <li>Internal operations workflows so the team can see status and next steps without pinging me</li>
+                <li>Three years of concurrent PM across web, marketing ops, and systems work — single point of accountability</li>
+              </ul>
+            </div>
+            <div class="outcome">
+              <h4>Outcome</h4>
+              <p>A web presence that matches the business and an operations layer that keeps working after the launch meeting ends. Three years on, still the person they call when something needs to get built and shipped — which is the best signal a freelancer can give a new client.</p>
+            </div>
+            <div class="case-actions no-print">
+              <a class="primary" href="https://shelhamergroup.com/" target="_blank" rel="noopener">View live site →</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="pull-interstitial no-print" aria-hidden="true">
+  <div class="container">
+    <blockquote>Ship what you build. <em>Keep shipping it</em>. For sixteen years running.</blockquote>
+    <cite>The short version of what I do</cite>
+  </div>
+</section>
+
+<section class="samples" id="samples">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-num">04 / Sample Works</span>
+      <div>
+        <h2 class="section-title">See more <em>actual outputs</em> — organized by discipline, not by client.</h2>
+        <p class="section-intro">Beyond the six case studies above — these are live Drive folders of additional work so you can check the craft yourself. Branding, site design, illustration, ad creatives, and copy. Tap a circle — it opens in a new tab.</p>
+      </div>
+    </div>
+
+    <div class="samples-grid no-print">
+      <a class="sample-bubble" href="https://drive.google.com/drive/folders/1ZB7z4CIkXs6Ig3qFip-jQMtcEw_ELcZJ?usp=sharing" target="_blank" rel="noopener">
+        <div class="ring"><div class="inside"><span class="glyph">B</span><div class="dots"><span></span><span></span><span></span></div></div></div>
+        <div class="discipline">Branding Design<em>01 / Identity</em></div>
+        <span class="click">Click here →</span>
+      </a>
+      <a class="sample-bubble" href="https://drive.google.com/drive/u/0/folders/1i1ppN5cMM6iHzZIhnGYNBLMf44Co42wN" target="_blank" rel="noopener">
+        <div class="ring"><div class="inside"><span class="glyph">W</span><div class="dots"><span></span><span></span><span></span></div></div></div>
+        <div class="discipline">Website Design<em>02 / Interfaces</em></div>
+        <span class="click">Click here →</span>
+      </a>
+      <a class="sample-bubble" href="https://drive.google.com/drive/u/0/folders/1i1ppN5cMM6iHzZIhnGYNBLMf44Co42wN" target="_blank" rel="noopener">
+        <div class="ring"><div class="inside"><span class="glyph">I</span><div class="dots"><span></span><span></span><span></span></div></div></div>
+        <div class="discipline">Illustration<em>03 / Visual</em></div>
+        <span class="click">Click here →</span>
+      </a>
+      <a class="sample-bubble" href="https://drive.google.com/drive/folders/1s3-wkiqVhMQQZ8Sfr3aGtf0D4OhlpDnU?usp=sharing" target="_blank" rel="noopener">
+        <div class="ring"><div class="inside"><span class="glyph">A</span><div class="dots"><span></span><span></span><span></span></div></div></div>
+        <div class="discipline">Ad Creatives<em>04 / Performance</em></div>
+        <span class="click">Click here →</span>
+      </a>
+      <a class="sample-bubble" href="https://drive.google.com/drive/folders/16ts4rlrnTa39tSSIDvbtXu-WQIr8gsv2?usp=drive_link" target="_blank" rel="noopener">
+        <div class="ring"><div class="inside"><span class="glyph">C</span><div class="dots"><span></span><span></span><span></span></div></div></div>
+        <div class="discipline">Copy<em>05 / Words</em></div>
+        <span class="click">Click here →</span>
+      </a>
+    </div>
+
+    <!-- Print-only flat list (Drive URLs spelled out for recruiters reading the PDF) -->
+    <div class="samples-flat">
+      <div class="sf-row"><span class="sf-key">01 / Branding Design</span><span class="sf-val">drive.google.com/drive/folders/1ZB7z4CIkXs6Ig3qFip-jQMtcEw_ELcZJ</span></div>
+      <div class="sf-row"><span class="sf-key">02 / Website Design</span><span class="sf-val">drive.google.com/drive/u/0/folders/1i1ppN5cMM6iHzZIhnGYNBLMf44Co42wN</span></div>
+      <div class="sf-row"><span class="sf-key">03 / Illustration Design</span><span class="sf-val">drive.google.com/drive/u/0/folders/1i1ppN5cMM6iHzZIhnGYNBLMf44Co42wN</span></div>
+      <div class="sf-row"><span class="sf-key">04 / Ad Creatives</span><span class="sf-val">drive.google.com/drive/folders/1s3-wkiqVhMQQZ8Sfr3aGtf0D4OhlpDnU</span></div>
+      <div class="sf-row"><span class="sf-key">05 / Copy</span><span class="sf-val">drive.google.com/drive/folders/16ts4rlrnTa39tSSIDvbtXu-WQIr8gsv2</span></div>
+    </div>
+
+  </div>
+</section>
+
+<section class="block alt" id="experience">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-num">05 / Experience</span>
+      <div>
+        <h2 class="section-title">The résumé part — <em>16 years</em> in one timeline.</h2>
+        <p class="section-intro">Long-term retainers, cross-functional roles, and client partnerships that have averaged multiple years each.</p>
+      </div>
+    </div>
+
+    <div class="timeline">
+
+      <div class="role">
+        <span class="role-date">Feb 2023 — Present</span>
+        <div>
+          <div class="role-title">Marketing Ops + Tech Project Manager</div>
+          <div class="role-client">S.S.S. Company (incl. Tonic) · United States · Remote · 3+ yr retainer</div>
+          <ul>
+            <li>Full marketing retainer — monthly calendar, blog production, Mailchimp newsletters, and social content (IG, FB, X, Pinterest) all planned and shipped as one system.</li>
+            <li>Blog research, outlines, drafting, and WordPress publishing tied to product launches and editorial calendars.</li>
+            <li>Mailchimp email campaigns — subject lines, preview text, branded HTML, blog teasers, and shop CTAs.</li>
+            <li>Built and maintained automated marketing workflows across GoHighLevel, Zapier, and ActiveCampaign — streamlining onboarding, nurture, and reactivation while eliminating manual handoffs.</li>
+            <li>Led the Joomla-to-Airtable catalog migration and a production video library restructure (see Selected Work).</li>
+            <li>Shipped branded websites and landing pages on WordPress, Shopify, and Squarespace with SEO, user-flow, and mobile-first considerations baked in.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role">
+        <span class="role-date">Apr 2023 — Present</span>
+        <div>
+          <div class="role-title">Tech Project Manager, Automation &amp; Web</div>
+          <div class="role-client">Shelhamer Group · <a href="https://shelhamergroup.com/" target="_blank" rel="noopener">shelhamergroup.com&nbsp;↗</a> · 3+ yr engagement</div>
+          <ul>
+            <li>Designed, built, and launched shelhamergroup.com — full site build covering architecture, page design, content production, and deployment.</li>
+            <li>Stood up custom automations for lead intake, client onboarding, and internal operations — removing manual handoffs and giving the team visibility without extra tools.</li>
+            <li>Project-managed concurrent initiatives across web, marketing ops, and systems as a single point of accountability from brief to shipped.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role">
+        <span class="role-date">Mar 2023 — Nov 2025</span>
+        <div>
+          <div class="role-title">Project Manager, Automation &amp; Design</div>
+          <div class="role-client">Bri Euton · United States · Coaching &amp; Personal Brand</div>
+          <ul>
+            <li>Solo PM, automation, and design lead across web builds, funnels, and campaign operations — single point of accountability from brief to ship.</li>
+            <li>Built and maintained CRM workflows, landing pages, and email sequences connecting lead generation to post-sale follow-up.</li>
+            <li>Produced brand-aligned design deliverables — graphics, email templates, social assets — using Canva, Figma, and Photoshop.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role">
+        <span class="role-date">Jan 2024 — Dec 2025</span>
+        <div>
+          <div class="role-title">Project Manager &amp; Automation</div>
+          <div class="role-client">Crucial Point Agency · United States · Retention Marketing</div>
+          <ul>
+            <li>Coordinated web, marketing, and automation deliverables across concurrent client engagements.</li>
+            <li>Built CRM workflows and email sequences aligned with active campaigns; produced reporting that reduced rework cycle-over-cycle.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role">
+        <span class="role-date">Jan 2014 — Oct 2025</span>
+        <div>
+          <div class="role-title">Project Manager</div>
+          <div class="role-client">Andy Ritchie · United States · Web Dev &amp; Creative Direction · 11+ yr partnership</div>
+          <ul>
+            <li>Managed WordPress and Shopify site builds end-to-end across dozens of client projects — wireframes, design direction, QA, launch, and ongoing maintenance.</li>
+            <li>Coordinated revision cycles and maintained brand consistency across concurrent builds.</li>
+            <li>Single point of accountability from brief to go-live, with zero dropped handoffs across the partnership.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role">
+        <span class="role-date">Jan 2024 — Aug 2025</span>
+        <div>
+          <div class="role-title">Project Manager</div>
+          <div class="role-client">Mathias Jensen / XL Solutions · Denmark · SaaS &amp; IT Consultancy</div>
+          <ul>
+            <li>Coordinated cross-functional delivery across developers, designers, and automation specialists on SaaS and IT-consultancy engagements.</li>
+            <li>Supported system integrations using HubSpot, Make.com, and API-based automations — tightening the data flow between CRM, marketing, and operations.</li>
+            <li>Produced campaign reports and onboarding documentation to reduce rework and speed new-client ramp-up.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role">
+        <span class="role-date">Jan 2021 — Feb 2023</span>
+        <div>
+          <div class="role-title">Project Manager</div>
+          <div class="role-client">KRONOSCOS · United States · Home Goods &amp; Interior Design</div>
+          <ul>
+            <li>Launched Shopify stores end-to-end: product catalog, payment integrations, UX optimization, and launch coordination.</li>
+            <li>Stood up internal PM systems in ClickUp and Trello, lifting team visibility and campaign alignment.</li>
+            <li>Directed production of photo and video assets for product campaigns.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role">
+        <span class="role-date">Apr 2020 — Dec 2022</span>
+        <div>
+          <div class="role-title">Project Manager</div>
+          <div class="role-client">Dan Netting / Netmeister Media · United Kingdom · Digital Products &amp; Coaching</div>
+          <ul>
+            <li>Led cross-functional teams to ship course funnels, sales pages, and webinar campaigns.</li>
+            <li>Owned KPI tracking, client communications, and delivery deadlines.</li>
+            <li>Promoted into a client-facing PM lead after starting in creative and admin support.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role">
+        <span class="role-date">Apr 2014 — Dec 2019</span>
+        <div>
+          <div class="role-title">Project Manager</div>
+          <div class="role-client">Alli Upham · United States · Marketing Strategy</div>
+          <ul>
+            <li>Managed course launches, Meta and Instagram ad campaigns, and webinar funnels for a global audience.</li>
+            <li>Partnered with strategists, copywriters, and designers to keep messaging and creative aligned across the funnel.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="role">
+        <span class="role-date">Sep 2013 — Oct 2018</span>
+        <div>
+          <div class="role-title">Project Coordinator</div>
+          <div class="role-client">Black Card Books · Canada &amp; United States · Publishing &amp; Media</div>
+          <ul>
+            <li>Coordinated launch timelines for 20+ author book launches, owning marketing, design, and media deliverables.</li>
+            <li>Ran email campaigns, media outreach, and creative development that grew event attendance and sales.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="edu">
+      <span class="edu-label">Education</span>
+      <div>
+        <div class="edu-title">Bachelor of Science in Nursing</div>
+        <div class="edu-school">Universidad de Sta. Isabel · Naga City, Philippines</div>
+        <div class="edu-dates">2003 — 2007</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="stack">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-num">06 / Stack</span>
+      <div>
+        <h2 class="section-title">Tools I <em>use weekly</em>.</h2>
+        <p class="section-intro">Not a resume dump — the tools I actually live in. Grouped by where they sit in a typical engagement.</p>
+      </div>
+    </div>
+
+    <div class="stack">
+      <div class="stack-col">
+        <h4>Automation</h4>
+        <ul>
+          <li>GoHighLevel</li>
+          <li>HubSpot</li>
+          <li>Salesforce</li>
+          <li>Zoho</li>
+          <li>Zapier</li>
+          <li>Make.com</li>
+          <li>n8n</li>
+          <li>ActiveCampaign</li>
+          <li>Airtable API</li>
+          <li>Odoo</li>
+        </ul>
+      </div>
+      <div class="stack-col">
+        <h4>AI &amp; agents</h4>
+        <ul>
+          <li>Claude</li>
+          <li>ChatGPT</li>
+          <li>Custom GPTs</li>
+          <li>Prompt engineering</li>
+          <li>AI chatbots (CRM)</li>
+          <li>Workflow agents</li>
+        </ul>
+      </div>
+      <div class="stack-col">
+        <h4>Web &amp; funnel</h4>
+        <ul>
+          <li>WordPress</li>
+          <li>Shopify</li>
+          <li>Squarespace</li>
+          <li>GoHighLevel sites</li>
+          <li>Wix</li>
+          <li>HTML / CSS</li>
+          <li>LMS + Membership</li>
+        </ul>
+      </div>
+      <div class="stack-col">
+        <h4>Ops &amp; PM</h4>
+        <ul>
+          <li>ClickUp</li>
+          <li>Notion</li>
+          <li>Asana</li>
+          <li>Trello</li>
+          <li>Airtable</li>
+          <li>Slack</li>
+          <li>Loom</li>
+          <li>Google Workspace</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="clients">
+  <div class="container">
+    <div class="section-head">
+      <span class="section-num">07 / Client Partnerships</span>
+      <div>
+        <h2 class="section-title">The clients who <em>keep renewing</em>.</h2>
+        <p class="section-intro">The best proof isn't a case study — it's whether someone keeps hiring you. These engagements have averaged multiple years each.</p>
+      </div>
+    </div>
+
+    <div class="clients-grid">
+      <div class="client-row">
+        <div>
+          <div class="c-name">Andy Ritchie</div>
+          <div class="c-descr">US coaching + web studio — platform build at <a href="https://imandyritchie.com" target="_blank" rel="noopener">imandyritchie.com</a>, plus end-to-end PM across dozens of WordPress &amp; Shopify client builds inside the studio.</div>
+        </div>
+        <div class="c-meta">11+ YRS · US</div>
+      </div>
+      <div class="client-row">
+        <div>
+          <div class="c-name">Oneeva Travel</div>
+          <div class="c-descr">Philippines-based premium travel agency — website + booking ops at <a href="https://www.oneevatravel.com" target="_blank" rel="noopener">oneevatravel.com</a>, private journeys &amp; signature tours to Japan + Europe with Odoo-based CRM.</div>
+        </div>
+        <div class="c-meta">Web + ops · PH</div>
+      </div>
+      <div class="client-row">
+        <div>
+          <div class="c-name">Crucial Point Agency</div>
+          <div class="c-descr">US retention-marketing agency (SLC) — agency site at <a href="https://crucialpointagency.com" target="_blank" rel="noopener">crucialpointagency.com</a>, internal delivery ops, Klaviyo + loyalty stack coordination.</div>
+        </div>
+        <div class="c-meta">2 YRS · US</div>
+      </div>
+      <div class="client-row">
+        <div>
+          <div class="c-name">Bri Euton</div>
+          <div class="c-descr">US coaching &amp; personal brand — solo PM, automation, and design lead across web builds, funnels, and campaign operations.</div>
+        </div>
+        <div class="c-meta">3 YRS · US</div>
+      </div>
+      <div class="client-row">
+        <div>
+          <div class="c-name">Alli Upham</div>
+          <div class="c-descr">US marketing strategist — course launches, Meta/Instagram ad funnels, webinar systems for a global coaching audience.</div>
+        </div>
+        <div class="c-meta">5+ YRS · US</div>
+      </div>
+      <div class="client-row">
+        <div>
+          <div class="c-name">Dan Netting / Netmeister</div>
+          <div class="c-descr">UK coaching business — full launch architecture, webinar funnels, reusable playbooks across multiple campaigns.</div>
+        </div>
+        <div class="c-meta">3 YRS · UK</div>
+      </div>
+      <div class="client-row">
+        <div>
+          <div class="c-name">Mathias Jensen · XL Solutions</div>
+          <div class="c-descr">Danish SaaS &amp; IT consultancy — HubSpot integrations, cross-functional PM, onboarding documentation.</div>
+        </div>
+        <div class="c-meta">2 YRS · DK</div>
+      </div>
+      <div class="client-row">
+        <div>
+          <div class="c-name">KRONOSCOS</div>
+          <div class="c-descr">US home-goods brand — Shopify store launches, internal PM systems in ClickUp, campaign production direction.</div>
+        </div>
+        <div class="c-meta">2 YRS · US</div>
+      </div>
+      <div class="client-row">
+        <div>
+          <div class="c-name">S.S.S. Company (incl. Tonic)</div>
+          <div class="c-descr">US brand — full marketing + tech retainer at <a href="https://ssscompany.com" target="_blank" rel="noopener">ssscompany.com</a>: blog production, Mailchimp newsletters, IG/FB/X/Pinterest content, GoHighLevel automations, Joomla→Airtable migration, content ops.</div>
+        </div>
+        <div class="c-meta">3+ YRS · US</div>
+      </div>
+      <div class="client-row">
+        <div>
+          <div class="c-name">Shelhamer Group</div>
+          <div class="c-descr">US business — designed, built, and launched <a href="https://shelhamergroup.com/" target="_blank" rel="noopener">shelhamergroup.com</a> from the ground up; stood up PM workflows and custom automations for lead intake and internal operations.</div>
+        </div>
+        <div class="c-meta">3+ YRS · US</div>
+      </div>
+      <div class="client-row">
+        <div>
+          <div class="c-name">Black Card Books</div>
+          <div class="c-descr">Canada / US publishing — coordinated launch timelines for 20+ author book launches across marketing, design, and media.</div>
+        </div>
+        <div class="c-meta">5 YRS · CA/US</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" style="padding: 140px 0; background: var(--paper-blush);">
+  <div class="container">
+    <div class="quote-block">
+      <div class="q-mark">"</div>
+      <blockquote>Jenny is the person I call when something has to <em>actually</em> get built and shipped. Sixteen years in and I've never had to explain the same thing twice.</blockquote>
+      <cite>Testimonial on request · Long-term client reference</cite>
+    </div>
+  </div>
+</section>
+
+<section class="cta-block" id="contact">
+  <div class="container">
+    <span class="section-num">08 / Next</span>
+    <div>
+      <h2>Want me to look at <em>your stack</em>?</h2>
+      <p>Taking on 2 new retainer slots this quarter. Best fit: agency owners, coaches, and founders drowning in half-built systems. Retainer or fixed-fee, your call. US, UK, AU, EU, and PH time-zone overlap available.</p>
+
+      <div class="cta-links">
+        <a href="mailto:jhng000@gmail.com" class="primary">Email me →</a>
+        <a href="https://www.linkedin.com/in/jenny-online-business-manager-project-manager/" target="_blank" rel="noopener">LinkedIn →</a>
+        <a href="Jenny-Lansangan-Combined.pdf">Download PDF →</a>
+      </div>
+
+      <div class="sign-row" style="display: flex; align-items: center; gap: 44px; flex-wrap: wrap; margin-bottom: 48px;">
+        <div class="sign-block">
+          <span class="sign-lead">Let's build something that lasts —</span>
+          <span class="signature">Jenny Lansangan</span>
+          <span class="sign-title">Tech PM · Marketing Ops · Automation</span>
+        </div>
+        <div class="seal no-print" aria-hidden="true">
+          <div class="ring-text">
+            <svg viewBox="0 0 132 132">
+              <defs>
+                <path id="seal-arc-top-cta" d="M 66,66 m -52,0 a 52,52 0 1,1 104,0" fill="none"/>
+                <path id="seal-arc-bot-cta" d="M 66,66 m -52,0 a 52,52 0 1,0 104,0" fill="none"/>
+              </defs>
+              <circle cx="66" cy="66" r="62" fill="none" stroke="rgba(230,199,168,0.55)" stroke-width="0.6"/>
+              <circle cx="66" cy="66" r="54" fill="none" stroke="rgba(230,199,168,0.35)" stroke-width="0.4"/>
+              <text>
+                <textPath href="#seal-arc-top-cta" startOffset="50%" text-anchor="middle" fill="#E6C7A8">EST · MMX · JENNY · LANSANGAN</textPath>
+              </text>
+              <text>
+                <textPath href="#seal-arc-bot-cta" startOffset="50%" text-anchor="middle" fill="#E6C7A8">· TECH PM · MARKETING OPS · AUTOMATION ·</textPath>
+              </text>
+            </svg>
+          </div>
+          <div class="center-mark" style="border-color: #E6C7A8; color: #E6C7A8;">J<em style="font-style: italic;">L</em></div>
+        </div>
+      </div>
+
+      <div class="footer-meta">
+        <div><strong>Based</strong>Naga City, Philippines</div>
+        <div><strong>Overlap</strong>US · UK · AU · CA · EU</div>
+        <div><strong>Availability</strong>15–30 hrs / week</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Graceful scroll reveal for case studies and sample bubbles + parallax on JL watermark
+  (function () {
+    var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced) return;
+
+    // Reveal on scroll
+    var targets = document.querySelectorAll('.case, .sample-bubble, .role, .service, .glance-cell');
+    targets.forEach(function (el) {
+      el.style.opacity = '0';
+      el.style.transform = 'translateY(18px)';
+      el.style.transition = 'opacity .7s cubic-bezier(.4,0,.2,1), transform .7s cubic-bezier(.4,0,.2,1)';
+    });
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry, i) {
+          if (entry.isIntersecting) {
+            var delay = (i % 5) * 60;
+            setTimeout(function () {
+              entry.target.style.opacity = '1';
+              entry.target.style.transform = 'translateY(0)';
+            }, delay);
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1, rootMargin: '0px 0px -8% 0px' });
+      targets.forEach(function (el) { io.observe(el); });
+    } else {
+      targets.forEach(function (el) { el.style.opacity = '1'; el.style.transform = 'none'; });
+    }
+
+    // Subtle parallax on the hero "JL" watermark and the samples background
+    var hero = document.querySelector('section.hero');
+    var samples = document.querySelector('section.samples');
+    function onScroll () {
+      var y = window.scrollY || 0;
+      if (hero) hero.style.setProperty('--shift', (y * 0.08) + 'px');
+      if (samples) samples.style.setProperty('--shift2', (y * 0.04) + 'px');
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+  })();
+
+  // Cursor-reactive glow on the hero
+  (function () {
+    var hero = document.querySelector('section.hero');
+    if (!hero) return;
+    var prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (prefersReduced) return;
+    hero.addEventListener('mousemove', function (e) {
+      var r = hero.getBoundingClientRect();
+      var x = ((e.clientX - r.left) / r.width) * 100;
+      var y = ((e.clientY - r.top) / r.height) * 100;
+      hero.style.setProperty('--mx', x + '%');
+      hero.style.setProperty('--my', y + '%');
+    });
+  })();
+</script>
+
+</body>
+</html>
